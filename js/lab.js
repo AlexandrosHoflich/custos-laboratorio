@@ -10,8 +10,11 @@ const D = await import('./nucleo/detect.js'); // copia de app/js/nucleo de v0.17
 
 // La librería solo lee de la caché del navegador. Ahí entra un archivo únicamente si pasó la huella (asegurar()).
 // Si falta alguno, la librería da error en vez de bajarlo sin comprobar.
+// La librería exige tener activa la vía local o la remota: se activa la local apuntando a una carpeta que NO existe,
+// así un archivo que no esté en la caché da 404 y error, nunca una descarga sin huella.
 env.allowRemoteModels = false;
-env.allowLocalModels = false;
+env.allowLocalModels = true;
+env.localModelPath = new URL('../sin-modelos/', import.meta.url).pathname;
 env.useBrowserCache = true;
 env.backends.onnx.wasm.wasmPaths = new URL('../lib/v3/', import.meta.url).href;
 // Varios núcleos si la página está aislada (servidor con COOP/COEP); en el iPad y el S25 se usa lo que haya.
