@@ -1,0 +1,3562 @@
+{
+ "meta": {
+  "descripcion": "Corpus FICTICIO del Laboratorio IA de Custos Nominum. Ningun dato es real.",
+  "semilla": 20261206,
+  "casos": 20,
+  "roles": [
+   "NNA",
+   "Madre",
+   "Padre",
+   "Hermano",
+   "Tia",
+   "Tio",
+   "Abuela",
+   "Abuelo",
+   "Cuidador",
+   "Agresor",
+   "Func"
+  ]
+ },
+ "docs": [
+  {
+   "id": "C-0001",
+   "sim": "7700021410",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700021410\nFecha de apertura: 09/03/2026. Motivo: omision o negligencia.\nEMILIANO RENGIFO PALACIOS, hijo de la señora Yorladis Palacios, ingresa al servicio.\nComparece Yorladis Palacios Ibarguen, C.C. 93.461.638, quien manifiesta que dio a luz a Emiliano hace 3 años.\nSe cita a Wuilmer Rengifo Pushaina, padre biologico, quien no asiste.\nEl NNA asiste al Colegio Santa Ines del barrio Villa Nueva.\nDulce Rengifo Palacios, otro hijo de la señora Palacios y del señor Rengifo, refiere que la convivencia es dificil.\nLa docente Liliana Ibarguen Zuluaga, tia materna del niño, ofrece apoyo.\nArelis Ibarguen Martinez, abuela materna, es la red de apoyo principal.\nSe ubica a Yeferson Rengifo Mosquera, abuelo paterno, en Sincelejo.\nMauricio Barrios Pushaina, quien no es el padre biologico del niño, convive con la señora Palacios desde hace dos años.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nLa señora Palacios refiere que Emiliano duerme con Dulce.\nLiliana indica que puede recibir a Emiliano los fines de semana.\nLa valoracion la realiza defensor de familia Oscar Medina Tapias.\nFirma Marcela Gomez Barrios, nutricionista del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Emiliano Rengifo Palacios",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Emiliano",
+      "Rengifo",
+      "Palacios"
+     ],
+     "formas": [
+      "EMILIANO RENGIFO PALACIOS",
+      "Emiliano",
+      "Emiliano Rengifo",
+      "Emiliano Rengifo Palacios",
+      "Rengifo"
+     ]
+    },
+    {
+     "nombre": "Yorladis Palacios Ibarguen",
+     "rol": "Madre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Yorladis",
+      "Palacios",
+      "Ibarguen"
+     ],
+     "formas": [
+      "Palacios",
+      "YORLADIS PALACIOS IBARGUEN",
+      "Yorladis",
+      "Yorladis Palacios",
+      "Yorladis Palacios Ibarguen"
+     ]
+    },
+    {
+     "nombre": "Wuilmer Rengifo Pushaina",
+     "rol": "Padre",
+     "dificultad": "despues",
+     "tokens": [
+      "Wuilmer",
+      "Rengifo",
+      "Pushaina"
+     ],
+     "formas": [
+      "Rengifo",
+      "WUILMER RENGIFO PUSHAINA",
+      "Wuilmer",
+      "Wuilmer Rengifo",
+      "Wuilmer Rengifo Pushaina"
+     ]
+    },
+    {
+     "nombre": "Dulce Rengifo Palacios",
+     "rol": "Hermano",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Dulce",
+      "Rengifo",
+      "Palacios"
+     ],
+     "formas": [
+      "DULCE RENGIFO PALACIOS",
+      "Dulce",
+      "Dulce Rengifo",
+      "Dulce Rengifo Palacios",
+      "Rengifo"
+     ]
+    },
+    {
+     "nombre": "Liliana Ibarguen Zuluaga",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Liliana",
+      "Ibarguen",
+      "Zuluaga"
+     ],
+     "formas": [
+      "Ibarguen",
+      "LILIANA IBARGUEN ZULUAGA",
+      "Liliana",
+      "Liliana Ibarguen",
+      "Liliana Ibarguen Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Arelis Ibarguen Martinez",
+     "rol": "Abuela",
+     "dificultad": "despues",
+     "tokens": [
+      "Arelis",
+      "Ibarguen",
+      "Martinez"
+     ],
+     "formas": [
+      "ARELIS IBARGUEN MARTINEZ",
+      "Arelis",
+      "Arelis Ibarguen",
+      "Arelis Ibarguen Martinez",
+      "Ibarguen"
+     ]
+    },
+    {
+     "nombre": "Yeferson Rengifo Mosquera",
+     "rol": "Abuelo",
+     "dificultad": "despues",
+     "tokens": [
+      "Yeferson",
+      "Rengifo",
+      "Mosquera"
+     ],
+     "formas": [
+      "Rengifo",
+      "YEFERSON RENGIFO MOSQUERA",
+      "Yeferson",
+      "Yeferson Rengifo",
+      "Yeferson Rengifo Mosquera"
+     ]
+    },
+    {
+     "nombre": "Mauricio Barrios Pushaina",
+     "rol": "Cuidador",
+     "dificultad": "negacion",
+     "tokens": [
+      "Mauricio",
+      "Barrios",
+      "Pushaina"
+     ],
+     "formas": [
+      "Barrios",
+      "MAURICIO BARRIOS PUSHAINA",
+      "Mauricio",
+      "Mauricio Barrios",
+      "Mauricio Barrios Pushaina"
+     ]
+    },
+    {
+     "nombre": "Oscar Medina Tapias",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Oscar",
+      "Medina",
+      "Tapias"
+     ],
+     "formas": [
+      "Medina",
+      "OSCAR MEDINA TAPIAS",
+      "Oscar",
+      "Oscar Medina",
+      "Oscar Medina Tapias"
+     ]
+    },
+    {
+     "nombre": "Marcela Gomez Barrios",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Marcela",
+      "Gomez",
+      "Barrios"
+     ],
+     "formas": [
+      "Gomez",
+      "MARCELA GOMEZ BARRIOS",
+      "Marcela",
+      "Marcela Gomez",
+      "Marcela Gomez Barrios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0002",
+   "sim": "7700095871",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700095871\nFecha de apertura: 16/06/2026. Motivo: omision o negligencia.\nVALERIA CUESTA MOSQUERA, hija de la señora Yolanda Mosquera, ingresa al servicio.\nComparece la progenitora Yolanda Mosquera Gomez, C.C. 55.217.844, celular 302 782 1843.\nEl progenitor Jorge Cuesta Rengifo no se presenta a la diligencia.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nTambien se entrevista a su hermano Matias Cuesta Mosquera, de 8 años.\nSe contacta a Nelcy Gomez Moreno, quien manifiesta ser hermana de la progenitora, y ofrece apoyo.\nArelis Gomez Pushaina, mama de la señora Yolanda, es la red de apoyo principal.\nSe ubica a Hernan Cuesta Pushaina en Sincelejo; se agenda llamada.\nCarlos Ibarguen Rodriguez, compañero sentimental de la progenitora, convive en la vivienda.\nSe remite a la Fundacion Renacer y a la Comisaria de Familia de Soledad.\nLa señora Mosquera refiere que Valeria duerme con Matias.\nNelcy indica que puede recibir a Valeria los fines de semana.\nLa valoracion la realiza trabajadora social Luisa Martinez Salgado.\nElaboró: Fredy Medina Lopez - Psicologo.\n",
+   "personas": [
+    {
+     "nombre": "Valeria Cuesta Mosquera",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Valeria",
+      "Cuesta",
+      "Mosquera"
+     ],
+     "formas": [
+      "Cuesta",
+      "VALERIA CUESTA MOSQUERA",
+      "Valeria",
+      "Valeria Cuesta",
+      "Valeria Cuesta Mosquera"
+     ]
+    },
+    {
+     "nombre": "Yolanda Mosquera Gomez",
+     "rol": "Madre",
+     "dificultad": "directo",
+     "tokens": [
+      "Yolanda",
+      "Mosquera",
+      "Gomez"
+     ],
+     "formas": [
+      "Mosquera",
+      "YOLANDA MOSQUERA GOMEZ",
+      "Yolanda",
+      "Yolanda Mosquera",
+      "Yolanda Mosquera Gomez"
+     ]
+    },
+    {
+     "nombre": "Jorge Cuesta Rengifo",
+     "rol": "Padre",
+     "dificultad": "directo",
+     "tokens": [
+      "Jorge",
+      "Cuesta",
+      "Rengifo"
+     ],
+     "formas": [
+      "Cuesta",
+      "JORGE CUESTA RENGIFO",
+      "Jorge",
+      "Jorge Cuesta",
+      "Jorge Cuesta Rengifo"
+     ]
+    },
+    {
+     "nombre": "Matias Cuesta Mosquera",
+     "rol": "Hermano",
+     "dificultad": "directo",
+     "tokens": [
+      "Matias",
+      "Cuesta",
+      "Mosquera"
+     ],
+     "formas": [
+      "Cuesta",
+      "MATIAS CUESTA MOSQUERA",
+      "Matias",
+      "Matias Cuesta",
+      "Matias Cuesta Mosquera"
+     ]
+    },
+    {
+     "nombre": "Nelcy Gomez Moreno",
+     "rol": "Tia",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Nelcy",
+      "Gomez",
+      "Moreno"
+     ],
+     "formas": [
+      "Gomez",
+      "NELCY GOMEZ MORENO",
+      "Nelcy",
+      "Nelcy Gomez",
+      "Nelcy Gomez Moreno"
+     ]
+    },
+    {
+     "nombre": "Arelis Gomez Pushaina",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Arelis",
+      "Gomez",
+      "Pushaina"
+     ],
+     "formas": [
+      "ARELIS GOMEZ PUSHAINA",
+      "Arelis",
+      "Arelis Gomez",
+      "Arelis Gomez Pushaina",
+      "Gomez"
+     ]
+    },
+    {
+     "nombre": "Hernan Cuesta Pushaina",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Hernan",
+      "Cuesta",
+      "Pushaina"
+     ],
+     "formas": [
+      "Cuesta",
+      "HERNAN CUESTA PUSHAINA",
+      "Hernan",
+      "Hernan Cuesta",
+      "Hernan Cuesta Pushaina"
+     ]
+    },
+    {
+     "nombre": "Carlos Ibarguen Rodriguez",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Carlos",
+      "Ibarguen",
+      "Rodriguez"
+     ],
+     "formas": [
+      "CARLOS IBARGUEN RODRIGUEZ",
+      "Carlos",
+      "Carlos Ibarguen",
+      "Carlos Ibarguen Rodriguez",
+      "Ibarguen"
+     ]
+    },
+    {
+     "nombre": "Luisa Martinez Salgado",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Luisa",
+      "Martinez",
+      "Salgado"
+     ],
+     "formas": [
+      "LUISA MARTINEZ SALGADO",
+      "Luisa",
+      "Luisa Martinez",
+      "Luisa Martinez Salgado",
+      "Martinez"
+     ]
+    },
+    {
+     "nombre": "Fredy Medina Lopez",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Fredy",
+      "Medina",
+      "Lopez"
+     ],
+     "formas": [
+      "FREDY MEDINA LOPEZ",
+      "Fredy",
+      "Fredy Medina",
+      "Fredy Medina Lopez",
+      "Medina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0003",
+   "sim": "7700073882",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700073882\nFecha de apertura: 01/01/2026. Motivo: omision o negligencia.\nMAICOL PALACIOS LOPEZ, hijo de la señora Nelcy Lopez, ingresa al servicio.\nComparece la progenitora Nelcy Lopez Medina, C.C. 76.573.692, celular 327 488 7064.\nEl progenitor Wilson Palacios Uriana no se presenta a la diligencia.\nPara constancia se firma en Barranquilla. Nota: CUMPLASE.\nSofia Palacios Lopez, hermana mayor del niño, refiere que la convivencia es dificil.\nSe contacta a Arelis Medina Medina, quien manifiesta ser hermana de la progenitora, y ofrece apoyo.\nShirley Medina Pushaina, mama de la señora Nelcy, es la red de apoyo principal.\nSe ubica a Jhoiner Palacios Salgado, padre del señor Wilson Palacios, en Sincelejo.\nDairo Quintero Rojas, quien no es el padre biologico del niño, convive con la señora Lopez desde hace dos años.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nLa señora Lopez refiere que Maicol duerme con Sofia.\nArelis indica que puede recibir a Maicol los fines de semana.\nLa valoracion la realiza trabajadora social Carolina Benitez Medina.\nFirma Yuranis Palacios Montano, defensora de familia del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Maicol Palacios Lopez",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Maicol",
+      "Palacios",
+      "Lopez"
+     ],
+     "formas": [
+      "MAICOL PALACIOS LOPEZ",
+      "Maicol",
+      "Maicol Palacios",
+      "Maicol Palacios Lopez",
+      "Palacios"
+     ]
+    },
+    {
+     "nombre": "Nelcy Lopez Medina",
+     "rol": "Madre",
+     "dificultad": "directo",
+     "tokens": [
+      "Nelcy",
+      "Lopez",
+      "Medina"
+     ],
+     "formas": [
+      "Lopez",
+      "NELCY LOPEZ MEDINA",
+      "Nelcy",
+      "Nelcy Lopez",
+      "Nelcy Lopez Medina"
+     ]
+    },
+    {
+     "nombre": "Wilson Palacios Uriana",
+     "rol": "Padre",
+     "dificultad": "directo",
+     "tokens": [
+      "Wilson",
+      "Palacios",
+      "Uriana"
+     ],
+     "formas": [
+      "Palacios",
+      "WILSON PALACIOS URIANA",
+      "Wilson",
+      "Wilson Palacios",
+      "Wilson Palacios Uriana"
+     ]
+    },
+    {
+     "nombre": "Sofia Palacios Lopez",
+     "rol": "Hermano",
+     "dificultad": "despues",
+     "tokens": [
+      "Sofia",
+      "Palacios",
+      "Lopez"
+     ],
+     "formas": [
+      "Palacios",
+      "SOFIA PALACIOS LOPEZ",
+      "Sofia",
+      "Sofia Palacios",
+      "Sofia Palacios Lopez"
+     ]
+    },
+    {
+     "nombre": "Arelis Medina Medina",
+     "rol": "Tia",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Arelis",
+      "Medina",
+      "Medina"
+     ],
+     "formas": [
+      "ARELIS MEDINA MEDINA",
+      "Arelis",
+      "Arelis Medina",
+      "Arelis Medina Medina",
+      "Medina"
+     ]
+    },
+    {
+     "nombre": "Shirley Medina Pushaina",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Shirley",
+      "Medina",
+      "Pushaina"
+     ],
+     "formas": [
+      "Medina",
+      "SHIRLEY MEDINA PUSHAINA",
+      "Shirley",
+      "Shirley Medina",
+      "Shirley Medina Pushaina"
+     ]
+    },
+    {
+     "nombre": "Jhoiner Palacios Salgado",
+     "rol": "Abuelo",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Jhoiner",
+      "Palacios",
+      "Salgado"
+     ],
+     "formas": [
+      "JHOINER PALACIOS SALGADO",
+      "Jhoiner",
+      "Jhoiner Palacios",
+      "Jhoiner Palacios Salgado",
+      "Palacios"
+     ]
+    },
+    {
+     "nombre": "Dairo Quintero Rojas",
+     "rol": "Cuidador",
+     "dificultad": "negacion",
+     "tokens": [
+      "Dairo",
+      "Quintero",
+      "Rojas"
+     ],
+     "formas": [
+      "DAIRO QUINTERO ROJAS",
+      "Dairo",
+      "Dairo Quintero",
+      "Dairo Quintero Rojas",
+      "Quintero"
+     ]
+    },
+    {
+     "nombre": "Carolina Benitez Medina",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Carolina",
+      "Benitez",
+      "Medina"
+     ],
+     "formas": [
+      "Benitez",
+      "CAROLINA BENITEZ MEDINA",
+      "Carolina",
+      "Carolina Benitez",
+      "Carolina Benitez Medina"
+     ]
+    },
+    {
+     "nombre": "Yuranis Palacios Montano",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Yuranis",
+      "Palacios",
+      "Montano"
+     ],
+     "formas": [
+      "Palacios",
+      "YURANIS PALACIOS MONTANO",
+      "Yuranis",
+      "Yuranis Palacios",
+      "Yuranis Palacios Montano"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0004",
+   "sim": "7700081993",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700081993\nFecha de apertura: 08/03/2026. Motivo: omision o negligencia.\nSe recibe a el niño SAMUEL VALENCIA CAICEDO, identificado con NUIP 1287098242.\nComparece la progenitora Paola Caicedo Ibarguen, C.C. 86.730.303, celular 310 231 2598.\nSe cita a Brayan Valencia Ibarguen, quien reconocio a Samuel en el registro civil, pero no asiste.\nPREGUNTADO: Cuentenos sobre su familia. CONTESTADO: Vivimos en Malambo, Atlantico.\nSantiago Valencia Caicedo, hermano mayor del niño, refiere que la convivencia es dificil.\nSe contacta a Wendy Ibarguen Caicedo, tia materna, quien ofrece apoyo.\nYeimy Ibarguen Zuluaga, mama de la señora Paola, es la red de apoyo principal.\nSe ubica a Jhoiner Valencia Mosquera, padre del señor Brayan Valencia, en Sincelejo.\nOscar Lopez Zuluaga, compañero sentimental de la progenitora, convive en la vivienda.\nPREGUNTADO: Cuentenos sobre su familia. CONTESTADO: Vivimos en Malambo, Atlantico.\nLa señora Caicedo refiere que Samuel duerme con Santiago.\nWendy indica que puede recibir a Samuel los fines de semana.\nLa valoracion la realiza psicologa Dayanna Gomez Salgado.\nFirma Shirley Lopez Epieyu, defensora de familia del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Samuel Valencia Caicedo",
+     "rol": "NNA",
+     "dificultad": "directo",
+     "tokens": [
+      "Samuel",
+      "Valencia",
+      "Caicedo"
+     ],
+     "formas": [
+      "SAMUEL VALENCIA CAICEDO",
+      "Samuel",
+      "Samuel Valencia",
+      "Samuel Valencia Caicedo",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Paola Caicedo Ibarguen",
+     "rol": "Madre",
+     "dificultad": "directo",
+     "tokens": [
+      "Paola",
+      "Caicedo",
+      "Ibarguen"
+     ],
+     "formas": [
+      "Caicedo",
+      "PAOLA CAICEDO IBARGUEN",
+      "Paola",
+      "Paola Caicedo",
+      "Paola Caicedo Ibarguen"
+     ]
+    },
+    {
+     "nombre": "Brayan Valencia Ibarguen",
+     "rol": "Padre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Brayan",
+      "Valencia",
+      "Ibarguen"
+     ],
+     "formas": [
+      "BRAYAN VALENCIA IBARGUEN",
+      "Brayan",
+      "Brayan Valencia",
+      "Brayan Valencia Ibarguen",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Santiago Valencia Caicedo",
+     "rol": "Hermano",
+     "dificultad": "despues",
+     "tokens": [
+      "Santiago",
+      "Valencia",
+      "Caicedo"
+     ],
+     "formas": [
+      "SANTIAGO VALENCIA CAICEDO",
+      "Santiago",
+      "Santiago Valencia",
+      "Santiago Valencia Caicedo",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Wendy Ibarguen Caicedo",
+     "rol": "Tia",
+     "dificultad": "despues",
+     "tokens": [
+      "Wendy",
+      "Ibarguen",
+      "Caicedo"
+     ],
+     "formas": [
+      "Ibarguen",
+      "WENDY IBARGUEN CAICEDO",
+      "Wendy",
+      "Wendy Ibarguen",
+      "Wendy Ibarguen Caicedo"
+     ]
+    },
+    {
+     "nombre": "Yeimy Ibarguen Zuluaga",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Yeimy",
+      "Ibarguen",
+      "Zuluaga"
+     ],
+     "formas": [
+      "Ibarguen",
+      "YEIMY IBARGUEN ZULUAGA",
+      "Yeimy",
+      "Yeimy Ibarguen",
+      "Yeimy Ibarguen Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Jhoiner Valencia Mosquera",
+     "rol": "Abuelo",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Jhoiner",
+      "Valencia",
+      "Mosquera"
+     ],
+     "formas": [
+      "JHOINER VALENCIA MOSQUERA",
+      "Jhoiner",
+      "Jhoiner Valencia",
+      "Jhoiner Valencia Mosquera",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Oscar Lopez Zuluaga",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Oscar",
+      "Lopez",
+      "Zuluaga"
+     ],
+     "formas": [
+      "Lopez",
+      "OSCAR LOPEZ ZULUAGA",
+      "Oscar",
+      "Oscar Lopez",
+      "Oscar Lopez Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Dayanna Gomez Salgado",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Dayanna",
+      "Gomez",
+      "Salgado"
+     ],
+     "formas": [
+      "DAYANNA GOMEZ SALGADO",
+      "Dayanna",
+      "Dayanna Gomez",
+      "Dayanna Gomez Salgado",
+      "Gomez"
+     ]
+    },
+    {
+     "nombre": "Shirley Lopez Epieyu",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Shirley",
+      "Lopez",
+      "Epieyu"
+     ],
+     "formas": [
+      "Lopez",
+      "SHIRLEY LOPEZ EPIEYU",
+      "Shirley",
+      "Shirley Lopez",
+      "Shirley Lopez Epieyu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0005",
+   "sim": "7700014784",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700014784\nFecha de apertura: 04/12/2026. Motivo: omision o negligencia.\nSe recibe a la niña LUCIANA MARTINEZ MOSQUERA, identificado con NUIP 1334136042.\nComparece la progenitora Marcela Mosquera Zuluaga, C.C. 75.885.320, celular 305 789 5746.\nSe cita a Hernan Martinez Cordoba, quien reconocio a Luciana en el registro civil, pero no asiste.\nPREGUNTADO: Cuentenos sobre su familia. CONTESTADO: Vivimos en Malambo, Atlantico.\nThiago Martinez Mosquera, hermano mayor de la niña, refiere que la convivencia es dificil.\nSe contacta a Andrea Zuluaga Zuluaga, tia materna, quien ofrece apoyo.\nShirley Zuluaga Cordoba, abuela materna, es la red de apoyo principal.\nSe ubica a Brayan Martinez Zuluaga, padre del señor Hernan Martinez, en Sincelejo.\nYair Gomez Moreno, compañero sentimental de la progenitora, convive en la vivienda.\nPara constancia se firma en Barranquilla. Nota: CUMPLASE.\nLa señora Mosquera refiere que Luciana duerme con Thiago.\nAndrea indica que puede recibir a Luciana los fines de semana.\nLa valoracion la realiza psicologo Fabian Lopez Uriana.\nElaboró: Leidy Lopez Salgado - Trabajadora Social.\n",
+   "personas": [
+    {
+     "nombre": "Luciana Martinez Mosquera",
+     "rol": "NNA",
+     "dificultad": "directo",
+     "tokens": [
+      "Luciana",
+      "Martinez",
+      "Mosquera"
+     ],
+     "formas": [
+      "LUCIANA MARTINEZ MOSQUERA",
+      "Luciana",
+      "Luciana Martinez",
+      "Luciana Martinez Mosquera",
+      "Martinez"
+     ]
+    },
+    {
+     "nombre": "Marcela Mosquera Zuluaga",
+     "rol": "Madre",
+     "dificultad": "directo",
+     "tokens": [
+      "Marcela",
+      "Mosquera",
+      "Zuluaga"
+     ],
+     "formas": [
+      "MARCELA MOSQUERA ZULUAGA",
+      "Marcela",
+      "Marcela Mosquera",
+      "Marcela Mosquera Zuluaga",
+      "Mosquera"
+     ]
+    },
+    {
+     "nombre": "Hernan Martinez Cordoba",
+     "rol": "Padre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Hernan",
+      "Martinez",
+      "Cordoba"
+     ],
+     "formas": [
+      "HERNAN MARTINEZ CORDOBA",
+      "Hernan",
+      "Hernan Martinez",
+      "Hernan Martinez Cordoba",
+      "Martinez"
+     ]
+    },
+    {
+     "nombre": "Thiago Martinez Mosquera",
+     "rol": "Hermano",
+     "dificultad": "despues",
+     "tokens": [
+      "Thiago",
+      "Martinez",
+      "Mosquera"
+     ],
+     "formas": [
+      "Martinez",
+      "THIAGO MARTINEZ MOSQUERA",
+      "Thiago",
+      "Thiago Martinez",
+      "Thiago Martinez Mosquera"
+     ]
+    },
+    {
+     "nombre": "Andrea Zuluaga Zuluaga",
+     "rol": "Tia",
+     "dificultad": "despues",
+     "tokens": [
+      "Andrea",
+      "Zuluaga",
+      "Zuluaga"
+     ],
+     "formas": [
+      "ANDREA ZULUAGA ZULUAGA",
+      "Andrea",
+      "Andrea Zuluaga",
+      "Andrea Zuluaga Zuluaga",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Shirley Zuluaga Cordoba",
+     "rol": "Abuela",
+     "dificultad": "despues",
+     "tokens": [
+      "Shirley",
+      "Zuluaga",
+      "Cordoba"
+     ],
+     "formas": [
+      "SHIRLEY ZULUAGA CORDOBA",
+      "Shirley",
+      "Shirley Zuluaga",
+      "Shirley Zuluaga Cordoba",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Brayan Martinez Zuluaga",
+     "rol": "Abuelo",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Brayan",
+      "Martinez",
+      "Zuluaga"
+     ],
+     "formas": [
+      "BRAYAN MARTINEZ ZULUAGA",
+      "Brayan",
+      "Brayan Martinez",
+      "Brayan Martinez Zuluaga",
+      "Martinez"
+     ]
+    },
+    {
+     "nombre": "Yair Gomez Moreno",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Yair",
+      "Gomez",
+      "Moreno"
+     ],
+     "formas": [
+      "Gomez",
+      "YAIR GOMEZ MORENO",
+      "Yair",
+      "Yair Gomez",
+      "Yair Gomez Moreno"
+     ]
+    },
+    {
+     "nombre": "Fabian Lopez Uriana",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Fabian",
+      "Lopez",
+      "Uriana"
+     ],
+     "formas": [
+      "FABIAN LOPEZ URIANA",
+      "Fabian",
+      "Fabian Lopez",
+      "Fabian Lopez Uriana",
+      "Lopez"
+     ]
+    },
+    {
+     "nombre": "Leidy Lopez Salgado",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Leidy",
+      "Lopez",
+      "Salgado"
+     ],
+     "formas": [
+      "LEIDY LOPEZ SALGADO",
+      "Leidy",
+      "Leidy Lopez",
+      "Leidy Lopez Salgado",
+      "Lopez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0006",
+   "sim": "7700023475",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700023475\nFecha de apertura: 18/01/2026. Motivo: omision o negligencia.\nSe recibe a el niño THIAGO ZULUAGA MEDINA, identificado con NUIP 1552449458.\nComparece la progenitora Yeimy Medina Salgado, C.C. 38.170.745, celular 304 434 7757.\nSe cita a Yair Zuluaga Rojas, quien reconocio a Thiago en el registro civil, pero no asiste.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nEmiliano Zuluaga Medina, hermano mayor del niño, refiere que la convivencia es dificil.\nLa docente Luisa Salgado Rojas, tia materna del niño, ofrece apoyo.\nYorladis Salgado Medina, abuela materna, es la red de apoyo principal.\nSe ubica a Brayan Zuluaga Uriana, abuelo paterno, en Sincelejo.\nOscar Martinez Benitez, compañero sentimental de la progenitora, convive en la vivienda.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nLa señora Medina refiere que Thiago duerme con Emiliano.\nLuisa indica que puede recibir a Thiago los fines de semana.\nLa valoracion la realiza trabajadora social Wendy Montano Cuesta.\nFirma Dairo Caicedo Barrios, trabajador social del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Thiago Zuluaga Medina",
+     "rol": "NNA",
+     "dificultad": "directo",
+     "tokens": [
+      "Thiago",
+      "Zuluaga",
+      "Medina"
+     ],
+     "formas": [
+      "THIAGO ZULUAGA MEDINA",
+      "Thiago",
+      "Thiago Zuluaga",
+      "Thiago Zuluaga Medina",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Yeimy Medina Salgado",
+     "rol": "Madre",
+     "dificultad": "directo",
+     "tokens": [
+      "Yeimy",
+      "Medina",
+      "Salgado"
+     ],
+     "formas": [
+      "Medina",
+      "YEIMY MEDINA SALGADO",
+      "Yeimy",
+      "Yeimy Medina",
+      "Yeimy Medina Salgado"
+     ]
+    },
+    {
+     "nombre": "Yair Zuluaga Rojas",
+     "rol": "Padre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Yair",
+      "Zuluaga",
+      "Rojas"
+     ],
+     "formas": [
+      "YAIR ZULUAGA ROJAS",
+      "Yair",
+      "Yair Zuluaga",
+      "Yair Zuluaga Rojas",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Emiliano Zuluaga Medina",
+     "rol": "Hermano",
+     "dificultad": "despues",
+     "tokens": [
+      "Emiliano",
+      "Zuluaga",
+      "Medina"
+     ],
+     "formas": [
+      "EMILIANO ZULUAGA MEDINA",
+      "Emiliano",
+      "Emiliano Zuluaga",
+      "Emiliano Zuluaga Medina",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Luisa Salgado Rojas",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Luisa",
+      "Salgado",
+      "Rojas"
+     ],
+     "formas": [
+      "LUISA SALGADO ROJAS",
+      "Luisa",
+      "Luisa Salgado",
+      "Luisa Salgado Rojas",
+      "Salgado"
+     ]
+    },
+    {
+     "nombre": "Yorladis Salgado Medina",
+     "rol": "Abuela",
+     "dificultad": "despues",
+     "tokens": [
+      "Yorladis",
+      "Salgado",
+      "Medina"
+     ],
+     "formas": [
+      "Salgado",
+      "YORLADIS SALGADO MEDINA",
+      "Yorladis",
+      "Yorladis Salgado",
+      "Yorladis Salgado Medina"
+     ]
+    },
+    {
+     "nombre": "Brayan Zuluaga Uriana",
+     "rol": "Abuelo",
+     "dificultad": "despues",
+     "tokens": [
+      "Brayan",
+      "Zuluaga",
+      "Uriana"
+     ],
+     "formas": [
+      "BRAYAN ZULUAGA URIANA",
+      "Brayan",
+      "Brayan Zuluaga",
+      "Brayan Zuluaga Uriana",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Oscar Martinez Benitez",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Oscar",
+      "Martinez",
+      "Benitez"
+     ],
+     "formas": [
+      "Martinez",
+      "OSCAR MARTINEZ BENITEZ",
+      "Oscar",
+      "Oscar Martinez",
+      "Oscar Martinez Benitez"
+     ]
+    },
+    {
+     "nombre": "Wendy Montano Cuesta",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Wendy",
+      "Montano",
+      "Cuesta"
+     ],
+     "formas": [
+      "Montano",
+      "WENDY MONTANO CUESTA",
+      "Wendy",
+      "Wendy Montano",
+      "Wendy Montano Cuesta"
+     ]
+    },
+    {
+     "nombre": "Dairo Caicedo Barrios",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Dairo",
+      "Caicedo",
+      "Barrios"
+     ],
+     "formas": [
+      "Caicedo",
+      "DAIRO CAICEDO BARRIOS",
+      "Dairo",
+      "Dairo Caicedo",
+      "Dairo Caicedo Barrios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0007",
+   "sim": "7700049976",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700049976\nFecha de apertura: 17/06/2026. Motivo: omision o negligencia.\nSAMUEL MEDINA MORENO, hijo de la señora Marcela Moreno, ingresa al servicio.\nComparece Marcela Moreno Epieyu, madre del niño, C.C. 14.163.930.\nSe cita a Yordan Medina Cuesta, padre biologico, quien no asiste.\nLa familia proviene de Maracaibo, Venezuela, y reside en el departamento de Bolivar.\nMaicol Medina Moreno, otro hijo de la señora Moreno y del señor Medina, refiere que la convivencia es dificil.\nLa docente Dayanna Epieyu Lopez, tia materna del niño, ofrece apoyo.\nNombre: Shirley Epieyu Herrera | Parentesco: abuela materna | Telefono: 329 970 8567\nSe ubica a Oscar Medina Pushaina, abuelo paterno, en Sincelejo.\nAndres Zuluaga Rojas, compañero sentimental de la progenitora, convive en la vivienda.\nEl NNA asiste al Colegio Santa Ines del barrio Villa Nueva.\nLa señora Moreno refiere que Samuel duerme con Maicol.\nDayanna indica que puede recibir a Samuel los fines de semana.\nLa valoracion la realiza comisario de familia Mauricio Arboleda Pushaina.\nElaboró: Javier Pushaina Barrios - Psicologo.\n",
+   "personas": [
+    {
+     "nombre": "Samuel Medina Moreno",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Samuel",
+      "Medina",
+      "Moreno"
+     ],
+     "formas": [
+      "Medina",
+      "SAMUEL MEDINA MORENO",
+      "Samuel",
+      "Samuel Medina",
+      "Samuel Medina Moreno"
+     ]
+    },
+    {
+     "nombre": "Marcela Moreno Epieyu",
+     "rol": "Madre",
+     "dificultad": "despues",
+     "tokens": [
+      "Marcela",
+      "Moreno",
+      "Epieyu"
+     ],
+     "formas": [
+      "MARCELA MORENO EPIEYU",
+      "Marcela",
+      "Marcela Moreno",
+      "Marcela Moreno Epieyu",
+      "Moreno"
+     ]
+    },
+    {
+     "nombre": "Yordan Medina Cuesta",
+     "rol": "Padre",
+     "dificultad": "despues",
+     "tokens": [
+      "Yordan",
+      "Medina",
+      "Cuesta"
+     ],
+     "formas": [
+      "Medina",
+      "YORDAN MEDINA CUESTA",
+      "Yordan",
+      "Yordan Medina",
+      "Yordan Medina Cuesta"
+     ]
+    },
+    {
+     "nombre": "Maicol Medina Moreno",
+     "rol": "Hermano",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Maicol",
+      "Medina",
+      "Moreno"
+     ],
+     "formas": [
+      "MAICOL MEDINA MORENO",
+      "Maicol",
+      "Maicol Medina",
+      "Maicol Medina Moreno",
+      "Medina"
+     ]
+    },
+    {
+     "nombre": "Dayanna Epieyu Lopez",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Dayanna",
+      "Epieyu",
+      "Lopez"
+     ],
+     "formas": [
+      "DAYANNA EPIEYU LOPEZ",
+      "Dayanna",
+      "Dayanna Epieyu",
+      "Dayanna Epieyu Lopez",
+      "Epieyu"
+     ]
+    },
+    {
+     "nombre": "Shirley Epieyu Herrera",
+     "rol": "Abuela",
+     "dificultad": "tabla",
+     "tokens": [
+      "Shirley",
+      "Epieyu",
+      "Herrera"
+     ],
+     "formas": [
+      "Epieyu",
+      "SHIRLEY EPIEYU HERRERA",
+      "Shirley",
+      "Shirley Epieyu",
+      "Shirley Epieyu Herrera"
+     ]
+    },
+    {
+     "nombre": "Oscar Medina Pushaina",
+     "rol": "Abuelo",
+     "dificultad": "despues",
+     "tokens": [
+      "Oscar",
+      "Medina",
+      "Pushaina"
+     ],
+     "formas": [
+      "Medina",
+      "OSCAR MEDINA PUSHAINA",
+      "Oscar",
+      "Oscar Medina",
+      "Oscar Medina Pushaina"
+     ]
+    },
+    {
+     "nombre": "Andres Zuluaga Rojas",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Andres",
+      "Zuluaga",
+      "Rojas"
+     ],
+     "formas": [
+      "ANDRES ZULUAGA ROJAS",
+      "Andres",
+      "Andres Zuluaga",
+      "Andres Zuluaga Rojas",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Mauricio Arboleda Pushaina",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Mauricio",
+      "Arboleda",
+      "Pushaina"
+     ],
+     "formas": [
+      "Arboleda",
+      "MAURICIO ARBOLEDA PUSHAINA",
+      "Mauricio",
+      "Mauricio Arboleda",
+      "Mauricio Arboleda Pushaina"
+     ]
+    },
+    {
+     "nombre": "Javier Pushaina Barrios",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Javier",
+      "Pushaina",
+      "Barrios"
+     ],
+     "formas": [
+      "JAVIER PUSHAINA BARRIOS",
+      "Javier",
+      "Javier Pushaina",
+      "Javier Pushaina Barrios",
+      "Pushaina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0008",
+   "sim": "7700022907",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700022907\nFecha de apertura: 12/05/2026. Motivo: omision o negligencia.\nSe recibe a el niño MATIAS MONTANO EPIEYU, identificado con NUIP 1670720320.\nComparece la progenitora Shirley Epieyu Cuesta, C.C. 53.508.452, celular 301 262 2571.\nSe cita a Brayan Montano Rodriguez, quien reconocio a Matias en el registro civil, pero no asiste.\nPREGUNTADO: Cuentenos sobre su familia. CONTESTADO: Vivimos en Malambo, Atlantico.\nDilan Montano Epieyu, hermano mayor del niño, refiere que la convivencia es dificil.\nSe contacta a Leidy Cuesta Cordoba, tia materna, quien ofrece apoyo.\nNombre: Gloria Cuesta Salgado | Parentesco: abuela materna | Telefono: 313 887 1306\nSe ubica a Fabian Montano Cordoba en Sincelejo; se agenda llamada.\nJhoiner Vargas Rojas, compañero sentimental de la progenitora, convive en la vivienda.\nPREGUNTADO: Cuentenos sobre su familia. CONTESTADO: Vivimos en Malambo, Atlantico.\nLa señora Epieyu refiere que Matias duerme con Dilan.\nLeidy indica que puede recibir a Matias los fines de semana.\nLa valoracion la realiza comisario de familia Javier Gomez Quintero.\nElaboró: Andres Rengifo Valencia - Defensor de Familia.\n",
+   "personas": [
+    {
+     "nombre": "Matias Montano Epieyu",
+     "rol": "NNA",
+     "dificultad": "directo",
+     "tokens": [
+      "Matias",
+      "Montano",
+      "Epieyu"
+     ],
+     "formas": [
+      "MATIAS MONTANO EPIEYU",
+      "Matias",
+      "Matias Montano",
+      "Matias Montano Epieyu",
+      "Montano"
+     ]
+    },
+    {
+     "nombre": "Shirley Epieyu Cuesta",
+     "rol": "Madre",
+     "dificultad": "directo",
+     "tokens": [
+      "Shirley",
+      "Epieyu",
+      "Cuesta"
+     ],
+     "formas": [
+      "Epieyu",
+      "SHIRLEY EPIEYU CUESTA",
+      "Shirley",
+      "Shirley Epieyu",
+      "Shirley Epieyu Cuesta"
+     ]
+    },
+    {
+     "nombre": "Brayan Montano Rodriguez",
+     "rol": "Padre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Brayan",
+      "Montano",
+      "Rodriguez"
+     ],
+     "formas": [
+      "BRAYAN MONTANO RODRIGUEZ",
+      "Brayan",
+      "Brayan Montano",
+      "Brayan Montano Rodriguez",
+      "Montano"
+     ]
+    },
+    {
+     "nombre": "Dilan Montano Epieyu",
+     "rol": "Hermano",
+     "dificultad": "despues",
+     "tokens": [
+      "Dilan",
+      "Montano",
+      "Epieyu"
+     ],
+     "formas": [
+      "DILAN MONTANO EPIEYU",
+      "Dilan",
+      "Dilan Montano",
+      "Dilan Montano Epieyu",
+      "Montano"
+     ]
+    },
+    {
+     "nombre": "Leidy Cuesta Cordoba",
+     "rol": "Tia",
+     "dificultad": "despues",
+     "tokens": [
+      "Leidy",
+      "Cuesta",
+      "Cordoba"
+     ],
+     "formas": [
+      "Cuesta",
+      "LEIDY CUESTA CORDOBA",
+      "Leidy",
+      "Leidy Cuesta",
+      "Leidy Cuesta Cordoba"
+     ]
+    },
+    {
+     "nombre": "Gloria Cuesta Salgado",
+     "rol": "Abuela",
+     "dificultad": "tabla",
+     "tokens": [
+      "Gloria",
+      "Cuesta",
+      "Salgado"
+     ],
+     "formas": [
+      "Cuesta",
+      "GLORIA CUESTA SALGADO",
+      "Gloria",
+      "Gloria Cuesta",
+      "Gloria Cuesta Salgado"
+     ]
+    },
+    {
+     "nombre": "Fabian Montano Cordoba",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Fabian",
+      "Montano",
+      "Cordoba"
+     ],
+     "formas": [
+      "FABIAN MONTANO CORDOBA",
+      "Fabian",
+      "Fabian Montano",
+      "Fabian Montano Cordoba",
+      "Montano"
+     ]
+    },
+    {
+     "nombre": "Jhoiner Vargas Rojas",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Jhoiner",
+      "Vargas",
+      "Rojas"
+     ],
+     "formas": [
+      "JHOINER VARGAS ROJAS",
+      "Jhoiner",
+      "Jhoiner Vargas",
+      "Jhoiner Vargas Rojas",
+      "Vargas"
+     ]
+    },
+    {
+     "nombre": "Javier Gomez Quintero",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Javier",
+      "Gomez",
+      "Quintero"
+     ],
+     "formas": [
+      "Gomez",
+      "JAVIER GOMEZ QUINTERO",
+      "Javier",
+      "Javier Gomez",
+      "Javier Gomez Quintero"
+     ]
+    },
+    {
+     "nombre": "Andres Rengifo Valencia",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Andres",
+      "Rengifo",
+      "Valencia"
+     ],
+     "formas": [
+      "ANDRES RENGIFO VALENCIA",
+      "Andres",
+      "Andres Rengifo",
+      "Andres Rengifo Valencia",
+      "Rengifo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0009",
+   "sim": "7700030968",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700030968\nFecha de apertura: 25/04/2026. Motivo: omision o negligencia.\nLUCIANA TAPIAS CASTRO, hija de la señora Dayanna Castro, ingresa al servicio.\nComparece la progenitora Dayanna Castro Ocampo, C.C. 68.777.326, celular 307 350 4801.\nEl progenitor Yordan Tapias Mosquera no se presenta a la diligencia.\nLa familia proviene de Maracaibo, Venezuela, y reside en el departamento de Bolivar.\nTambien se entrevista a su hermano Matias Tapias Castro, de 16 años.\nLa docente Liliana Ocampo Benitez, tia materna de la niña, ofrece apoyo.\nAndrea Ocampo Ocampo, mama de la señora Dayanna, es la red de apoyo principal.\nSe ubica a Dairo Tapias Caicedo, padre del señor Yordan Tapias, en Sincelejo.\nFabian Zuluaga Salgado, compañero sentimental de la progenitora, convive en la vivienda.\nPara constancia se firma en Barranquilla. Nota: CUMPLASE.\nLa señora Castro refiere que Luciana duerme con Matias.\nLiliana indica que puede recibir a Luciana los fines de semana.\nLa valoracion la realiza comisario de familia Fredy Medina Montano.\nFirma Carolina Medina Ibarguen, nutricionista del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Luciana Tapias Castro",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Luciana",
+      "Tapias",
+      "Castro"
+     ],
+     "formas": [
+      "LUCIANA TAPIAS CASTRO",
+      "Luciana",
+      "Luciana Tapias",
+      "Luciana Tapias Castro",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Dayanna Castro Ocampo",
+     "rol": "Madre",
+     "dificultad": "directo",
+     "tokens": [
+      "Dayanna",
+      "Castro",
+      "Ocampo"
+     ],
+     "formas": [
+      "Castro",
+      "DAYANNA CASTRO OCAMPO",
+      "Dayanna",
+      "Dayanna Castro",
+      "Dayanna Castro Ocampo"
+     ]
+    },
+    {
+     "nombre": "Yordan Tapias Mosquera",
+     "rol": "Padre",
+     "dificultad": "directo",
+     "tokens": [
+      "Yordan",
+      "Tapias",
+      "Mosquera"
+     ],
+     "formas": [
+      "Tapias",
+      "YORDAN TAPIAS MOSQUERA",
+      "Yordan",
+      "Yordan Tapias",
+      "Yordan Tapias Mosquera"
+     ]
+    },
+    {
+     "nombre": "Matias Tapias Castro",
+     "rol": "Hermano",
+     "dificultad": "directo",
+     "tokens": [
+      "Matias",
+      "Tapias",
+      "Castro"
+     ],
+     "formas": [
+      "MATIAS TAPIAS CASTRO",
+      "Matias",
+      "Matias Tapias",
+      "Matias Tapias Castro",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Liliana Ocampo Benitez",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Liliana",
+      "Ocampo",
+      "Benitez"
+     ],
+     "formas": [
+      "LILIANA OCAMPO BENITEZ",
+      "Liliana",
+      "Liliana Ocampo",
+      "Liliana Ocampo Benitez",
+      "Ocampo"
+     ]
+    },
+    {
+     "nombre": "Andrea Ocampo Ocampo",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Andrea",
+      "Ocampo",
+      "Ocampo"
+     ],
+     "formas": [
+      "ANDREA OCAMPO OCAMPO",
+      "Andrea",
+      "Andrea Ocampo",
+      "Andrea Ocampo Ocampo",
+      "Ocampo"
+     ]
+    },
+    {
+     "nombre": "Dairo Tapias Caicedo",
+     "rol": "Abuelo",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Dairo",
+      "Tapias",
+      "Caicedo"
+     ],
+     "formas": [
+      "DAIRO TAPIAS CAICEDO",
+      "Dairo",
+      "Dairo Tapias",
+      "Dairo Tapias Caicedo",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Fabian Zuluaga Salgado",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Fabian",
+      "Zuluaga",
+      "Salgado"
+     ],
+     "formas": [
+      "FABIAN ZULUAGA SALGADO",
+      "Fabian",
+      "Fabian Zuluaga",
+      "Fabian Zuluaga Salgado",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Fredy Medina Montano",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Fredy",
+      "Medina",
+      "Montano"
+     ],
+     "formas": [
+      "FREDY MEDINA MONTANO",
+      "Fredy",
+      "Fredy Medina",
+      "Fredy Medina Montano",
+      "Medina"
+     ]
+    },
+    {
+     "nombre": "Carolina Medina Ibarguen",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Carolina",
+      "Medina",
+      "Ibarguen"
+     ],
+     "formas": [
+      "CAROLINA MEDINA IBARGUEN",
+      "Carolina",
+      "Carolina Medina",
+      "Carolina Medina Ibarguen",
+      "Medina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0010",
+   "sim": "7700080249",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700080249\nFecha de apertura: 06/06/2026. Motivo: omision o negligencia.\nNEYMAR IBARGUEN ZULUAGA, hijo de la señora Luisa Zuluaga, ingresa al servicio.\nComparece Luisa Zuluaga Caicedo, madre del niño, C.C. 30.194.726.\nSe cita a Eliecer Ibarguen Zuluaga, padre biologico, quien no asiste.\nPara constancia se firma en Barranquilla. Nota: CUMPLASE.\nSamuel Ibarguen Zuluaga, hermano mayor del niño, refiere que la convivencia es dificil.\nLa docente Yuranis Caicedo Mosquera, tia materna del niño, ofrece apoyo.\nNelcy Caicedo Palacios, mama de la señora Luisa, es la red de apoyo principal.\nSe ubica a Jhoiner Ibarguen Barrios en Sincelejo; se agenda llamada.\nArnulfo Cordoba Vargas, compañero sentimental de la progenitora, convive en la vivienda.\nPREGUNTADO: Cuentenos sobre su familia. CONTESTADO: Vivimos en Malambo, Atlantico.\nLa señora Zuluaga refiere que Neymar duerme con Samuel.\nYuranis indica que puede recibir a Neymar los fines de semana.\nLa valoracion la realiza trabajador social Hernan Medina Barrios.\nFirma Javier Moreno Quintero, comisario de familia del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Neymar Ibarguen Zuluaga",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Neymar",
+      "Ibarguen",
+      "Zuluaga"
+     ],
+     "formas": [
+      "Ibarguen",
+      "NEYMAR IBARGUEN ZULUAGA",
+      "Neymar",
+      "Neymar Ibarguen",
+      "Neymar Ibarguen Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Luisa Zuluaga Caicedo",
+     "rol": "Madre",
+     "dificultad": "despues",
+     "tokens": [
+      "Luisa",
+      "Zuluaga",
+      "Caicedo"
+     ],
+     "formas": [
+      "LUISA ZULUAGA CAICEDO",
+      "Luisa",
+      "Luisa Zuluaga",
+      "Luisa Zuluaga Caicedo",
+      "Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Eliecer Ibarguen Zuluaga",
+     "rol": "Padre",
+     "dificultad": "despues",
+     "tokens": [
+      "Eliecer",
+      "Ibarguen",
+      "Zuluaga"
+     ],
+     "formas": [
+      "ELIECER IBARGUEN ZULUAGA",
+      "Eliecer",
+      "Eliecer Ibarguen",
+      "Eliecer Ibarguen Zuluaga",
+      "Ibarguen"
+     ]
+    },
+    {
+     "nombre": "Samuel Ibarguen Zuluaga",
+     "rol": "Hermano",
+     "dificultad": "despues",
+     "tokens": [
+      "Samuel",
+      "Ibarguen",
+      "Zuluaga"
+     ],
+     "formas": [
+      "Ibarguen",
+      "SAMUEL IBARGUEN ZULUAGA",
+      "Samuel",
+      "Samuel Ibarguen",
+      "Samuel Ibarguen Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Yuranis Caicedo Mosquera",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Yuranis",
+      "Caicedo",
+      "Mosquera"
+     ],
+     "formas": [
+      "Caicedo",
+      "YURANIS CAICEDO MOSQUERA",
+      "Yuranis",
+      "Yuranis Caicedo",
+      "Yuranis Caicedo Mosquera"
+     ]
+    },
+    {
+     "nombre": "Nelcy Caicedo Palacios",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Nelcy",
+      "Caicedo",
+      "Palacios"
+     ],
+     "formas": [
+      "Caicedo",
+      "NELCY CAICEDO PALACIOS",
+      "Nelcy",
+      "Nelcy Caicedo",
+      "Nelcy Caicedo Palacios"
+     ]
+    },
+    {
+     "nombre": "Jhoiner Ibarguen Barrios",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Jhoiner",
+      "Ibarguen",
+      "Barrios"
+     ],
+     "formas": [
+      "Ibarguen",
+      "JHOINER IBARGUEN BARRIOS",
+      "Jhoiner",
+      "Jhoiner Ibarguen",
+      "Jhoiner Ibarguen Barrios"
+     ]
+    },
+    {
+     "nombre": "Arnulfo Cordoba Vargas",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Arnulfo",
+      "Cordoba",
+      "Vargas"
+     ],
+     "formas": [
+      "ARNULFO CORDOBA VARGAS",
+      "Arnulfo",
+      "Arnulfo Cordoba",
+      "Arnulfo Cordoba Vargas",
+      "Cordoba"
+     ]
+    },
+    {
+     "nombre": "Hernan Medina Barrios",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Hernan",
+      "Medina",
+      "Barrios"
+     ],
+     "formas": [
+      "HERNAN MEDINA BARRIOS",
+      "Hernan",
+      "Hernan Medina",
+      "Hernan Medina Barrios",
+      "Medina"
+     ]
+    },
+    {
+     "nombre": "Javier Moreno Quintero",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Javier",
+      "Moreno",
+      "Quintero"
+     ],
+     "formas": [
+      "JAVIER MORENO QUINTERO",
+      "Javier",
+      "Javier Moreno",
+      "Javier Moreno Quintero",
+      "Moreno"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0011",
+   "sim": "7700016370",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700016370\nFecha de apertura: 24/01/2026. Motivo: omision o negligencia.\nNEYMAR VARGAS PALACIOS, hijo de la señora Arelis Palacios, ingresa al servicio.\nComparece Arelis Palacios Cordoba, madre del niño, C.C. 43.798.576.\nSe cita a Andres Vargas Valencia, padre biologico, quien no asiste.\nPara constancia se firma en Barranquilla. Nota: CUMPLASE.\nTambien se entrevista a su hermana Mariana Vargas Palacios, de 10 años.\nLa docente Yeimy Cordoba Rojas, tia materna del niño, ofrece apoyo.\nCarolina Cordoba Uriana, mama de la señora Arelis, es la red de apoyo principal.\nSe ubica a Oscar Vargas Montano, padre del señor Andres Vargas, en Sincelejo.\nBrayan Herrera Rojas, quien no es el padre biologico del niño, convive con la señora Palacios desde hace dos años.\nEl NNA asiste al Colegio Santa Ines del barrio Villa Nueva.\nLa señora Palacios refiere que Neymar duerme con Mariana.\nYeimy indica que puede recibir a Neymar los fines de semana.\nLa valoracion la realiza psicologa Keila Rengifo Montano.\nElaboró: Andrea Moreno Mosquera - Nutricionista.\n",
+   "personas": [
+    {
+     "nombre": "Neymar Vargas Palacios",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Neymar",
+      "Vargas",
+      "Palacios"
+     ],
+     "formas": [
+      "NEYMAR VARGAS PALACIOS",
+      "Neymar",
+      "Neymar Vargas",
+      "Neymar Vargas Palacios",
+      "Vargas"
+     ]
+    },
+    {
+     "nombre": "Arelis Palacios Cordoba",
+     "rol": "Madre",
+     "dificultad": "despues",
+     "tokens": [
+      "Arelis",
+      "Palacios",
+      "Cordoba"
+     ],
+     "formas": [
+      "ARELIS PALACIOS CORDOBA",
+      "Arelis",
+      "Arelis Palacios",
+      "Arelis Palacios Cordoba",
+      "Palacios"
+     ]
+    },
+    {
+     "nombre": "Andres Vargas Valencia",
+     "rol": "Padre",
+     "dificultad": "despues",
+     "tokens": [
+      "Andres",
+      "Vargas",
+      "Valencia"
+     ],
+     "formas": [
+      "ANDRES VARGAS VALENCIA",
+      "Andres",
+      "Andres Vargas",
+      "Andres Vargas Valencia",
+      "Vargas"
+     ]
+    },
+    {
+     "nombre": "Mariana Vargas Palacios",
+     "rol": "Hermano",
+     "dificultad": "directo",
+     "tokens": [
+      "Mariana",
+      "Vargas",
+      "Palacios"
+     ],
+     "formas": [
+      "MARIANA VARGAS PALACIOS",
+      "Mariana",
+      "Mariana Vargas",
+      "Mariana Vargas Palacios",
+      "Vargas"
+     ]
+    },
+    {
+     "nombre": "Yeimy Cordoba Rojas",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Yeimy",
+      "Cordoba",
+      "Rojas"
+     ],
+     "formas": [
+      "Cordoba",
+      "YEIMY CORDOBA ROJAS",
+      "Yeimy",
+      "Yeimy Cordoba",
+      "Yeimy Cordoba Rojas"
+     ]
+    },
+    {
+     "nombre": "Carolina Cordoba Uriana",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Carolina",
+      "Cordoba",
+      "Uriana"
+     ],
+     "formas": [
+      "CAROLINA CORDOBA URIANA",
+      "Carolina",
+      "Carolina Cordoba",
+      "Carolina Cordoba Uriana",
+      "Cordoba"
+     ]
+    },
+    {
+     "nombre": "Oscar Vargas Montano",
+     "rol": "Abuelo",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Oscar",
+      "Vargas",
+      "Montano"
+     ],
+     "formas": [
+      "OSCAR VARGAS MONTANO",
+      "Oscar",
+      "Oscar Vargas",
+      "Oscar Vargas Montano",
+      "Vargas"
+     ]
+    },
+    {
+     "nombre": "Brayan Herrera Rojas",
+     "rol": "Cuidador",
+     "dificultad": "negacion",
+     "tokens": [
+      "Brayan",
+      "Herrera",
+      "Rojas"
+     ],
+     "formas": [
+      "BRAYAN HERRERA ROJAS",
+      "Brayan",
+      "Brayan Herrera",
+      "Brayan Herrera Rojas",
+      "Herrera"
+     ]
+    },
+    {
+     "nombre": "Keila Rengifo Montano",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Keila",
+      "Rengifo",
+      "Montano"
+     ],
+     "formas": [
+      "KEILA RENGIFO MONTANO",
+      "Keila",
+      "Keila Rengifo",
+      "Keila Rengifo Montano",
+      "Rengifo"
+     ]
+    },
+    {
+     "nombre": "Andrea Moreno Mosquera",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Andrea",
+      "Moreno",
+      "Mosquera"
+     ],
+     "formas": [
+      "ANDREA MORENO MOSQUERA",
+      "Andrea",
+      "Andrea Moreno",
+      "Andrea Moreno Mosquera",
+      "Moreno"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0012",
+   "sim": "7700020561",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700020561\nFecha de apertura: 02/06/2026. Motivo: omision o negligencia.\nTHALIANA HERRERA MOSQUERA, hija de la señora Keila Mosquera, ingresa al servicio.\nComparece Keila Mosquera Montano, madre de la niña, C.C. 65.909.295.\nEl progenitor Kendry Herrera Ibarguen no se presenta a la diligencia.\nLa familia proviene de Maracaibo, Venezuela, y reside en el departamento de Bolivar.\nSamuel Herrera Mosquera, otro hijo de la señora Mosquera y del señor Herrera, refiere que la convivencia es dificil.\nLa docente Leidy Montano Vargas, tia materna de la niña, ofrece apoyo.\nNombre: Dayanna Montano Rengifo | Parentesco: abuela materna | Telefono: 327 575 9483\nSe ubica a Carlos Herrera Ibarguen en Sincelejo; se agenda llamada.\nArnulfo Moreno Rojas, compañero sentimental de la progenitora, convive en la vivienda.\nEl NNA asiste al Colegio Santa Ines del barrio Villa Nueva.\nLa señora Mosquera refiere que Thaliana duerme con Samuel.\nLeidy indica que puede recibir a Thaliana los fines de semana.\nLa valoracion la realiza psicologo Fredy Epieyu Ibarguen.\nFirma Andrea Ocampo Arboleda, psicologa del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Thaliana Herrera Mosquera",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Thaliana",
+      "Herrera",
+      "Mosquera"
+     ],
+     "formas": [
+      "Herrera",
+      "THALIANA HERRERA MOSQUERA",
+      "Thaliana",
+      "Thaliana Herrera",
+      "Thaliana Herrera Mosquera"
+     ]
+    },
+    {
+     "nombre": "Keila Mosquera Montano",
+     "rol": "Madre",
+     "dificultad": "despues",
+     "tokens": [
+      "Keila",
+      "Mosquera",
+      "Montano"
+     ],
+     "formas": [
+      "KEILA MOSQUERA MONTANO",
+      "Keila",
+      "Keila Mosquera",
+      "Keila Mosquera Montano",
+      "Mosquera"
+     ]
+    },
+    {
+     "nombre": "Kendry Herrera Ibarguen",
+     "rol": "Padre",
+     "dificultad": "directo",
+     "tokens": [
+      "Kendry",
+      "Herrera",
+      "Ibarguen"
+     ],
+     "formas": [
+      "Herrera",
+      "KENDRY HERRERA IBARGUEN",
+      "Kendry",
+      "Kendry Herrera",
+      "Kendry Herrera Ibarguen"
+     ]
+    },
+    {
+     "nombre": "Samuel Herrera Mosquera",
+     "rol": "Hermano",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Samuel",
+      "Herrera",
+      "Mosquera"
+     ],
+     "formas": [
+      "Herrera",
+      "SAMUEL HERRERA MOSQUERA",
+      "Samuel",
+      "Samuel Herrera",
+      "Samuel Herrera Mosquera"
+     ]
+    },
+    {
+     "nombre": "Leidy Montano Vargas",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Leidy",
+      "Montano",
+      "Vargas"
+     ],
+     "formas": [
+      "LEIDY MONTANO VARGAS",
+      "Leidy",
+      "Leidy Montano",
+      "Leidy Montano Vargas",
+      "Montano"
+     ]
+    },
+    {
+     "nombre": "Dayanna Montano Rengifo",
+     "rol": "Abuela",
+     "dificultad": "tabla",
+     "tokens": [
+      "Dayanna",
+      "Montano",
+      "Rengifo"
+     ],
+     "formas": [
+      "DAYANNA MONTANO RENGIFO",
+      "Dayanna",
+      "Dayanna Montano",
+      "Dayanna Montano Rengifo",
+      "Montano"
+     ]
+    },
+    {
+     "nombre": "Carlos Herrera Ibarguen",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Carlos",
+      "Herrera",
+      "Ibarguen"
+     ],
+     "formas": [
+      "CARLOS HERRERA IBARGUEN",
+      "Carlos",
+      "Carlos Herrera",
+      "Carlos Herrera Ibarguen",
+      "Herrera"
+     ]
+    },
+    {
+     "nombre": "Arnulfo Moreno Rojas",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Arnulfo",
+      "Moreno",
+      "Rojas"
+     ],
+     "formas": [
+      "ARNULFO MORENO ROJAS",
+      "Arnulfo",
+      "Arnulfo Moreno",
+      "Arnulfo Moreno Rojas",
+      "Moreno"
+     ]
+    },
+    {
+     "nombre": "Fredy Epieyu Ibarguen",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Fredy",
+      "Epieyu",
+      "Ibarguen"
+     ],
+     "formas": [
+      "Epieyu",
+      "FREDY EPIEYU IBARGUEN",
+      "Fredy",
+      "Fredy Epieyu",
+      "Fredy Epieyu Ibarguen"
+     ]
+    },
+    {
+     "nombre": "Andrea Ocampo Arboleda",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Andrea",
+      "Ocampo",
+      "Arboleda"
+     ],
+     "formas": [
+      "ANDREA OCAMPO ARBOLEDA",
+      "Andrea",
+      "Andrea Ocampo",
+      "Andrea Ocampo Arboleda",
+      "Ocampo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0013",
+   "sim": "7700038172",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700038172\nFecha de apertura: 25/12/2026. Motivo: omision o negligencia.\nMATIAS RODRIGUEZ CASTRO, hijo de la señora Carolina Castro, ingresa al servicio.\nComparece Carolina Castro Pushaina, madre del niño, C.C. 12.968.424.\nSe cita a Yair Rodriguez Palacios, quien reconocio a Matias en el registro civil, pero no asiste.\nPara constancia se firma en Barranquilla. Nota: CUMPLASE.\nSalome Rodriguez Castro, otro hijo de la señora Castro y del señor Rodriguez, refiere que la convivencia es dificil.\nSe contacta a Sandra Pushaina Zuluaga, tia materna, quien ofrece apoyo.\nGloria Pushaina Salgado, abuela materna, es la red de apoyo principal.\nSe ubica a Yeferson Rodriguez Castro en Sincelejo; se agenda llamada.\nHernan Tapias Moreno, compañero sentimental de la progenitora, convive en la vivienda.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nLa señora Castro refiere que Matias duerme con Salome.\nSandra indica que puede recibir a Matias los fines de semana.\nLa valoracion la realiza psicologa Yeimy Rodriguez Salgado.\nElaboró: Fredy Cordoba Palacios - Defensor de Familia.\n",
+   "personas": [
+    {
+     "nombre": "Matias Rodriguez Castro",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Matias",
+      "Rodriguez",
+      "Castro"
+     ],
+     "formas": [
+      "MATIAS RODRIGUEZ CASTRO",
+      "Matias",
+      "Matias Rodriguez",
+      "Matias Rodriguez Castro",
+      "Rodriguez"
+     ]
+    },
+    {
+     "nombre": "Carolina Castro Pushaina",
+     "rol": "Madre",
+     "dificultad": "despues",
+     "tokens": [
+      "Carolina",
+      "Castro",
+      "Pushaina"
+     ],
+     "formas": [
+      "CAROLINA CASTRO PUSHAINA",
+      "Carolina",
+      "Carolina Castro",
+      "Carolina Castro Pushaina",
+      "Castro"
+     ]
+    },
+    {
+     "nombre": "Yair Rodriguez Palacios",
+     "rol": "Padre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Yair",
+      "Rodriguez",
+      "Palacios"
+     ],
+     "formas": [
+      "Rodriguez",
+      "YAIR RODRIGUEZ PALACIOS",
+      "Yair",
+      "Yair Rodriguez",
+      "Yair Rodriguez Palacios"
+     ]
+    },
+    {
+     "nombre": "Salome Rodriguez Castro",
+     "rol": "Hermano",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Salome",
+      "Rodriguez",
+      "Castro"
+     ],
+     "formas": [
+      "Rodriguez",
+      "SALOME RODRIGUEZ CASTRO",
+      "Salome",
+      "Salome Rodriguez",
+      "Salome Rodriguez Castro"
+     ]
+    },
+    {
+     "nombre": "Sandra Pushaina Zuluaga",
+     "rol": "Tia",
+     "dificultad": "despues",
+     "tokens": [
+      "Sandra",
+      "Pushaina",
+      "Zuluaga"
+     ],
+     "formas": [
+      "Pushaina",
+      "SANDRA PUSHAINA ZULUAGA",
+      "Sandra",
+      "Sandra Pushaina",
+      "Sandra Pushaina Zuluaga"
+     ]
+    },
+    {
+     "nombre": "Gloria Pushaina Salgado",
+     "rol": "Abuela",
+     "dificultad": "despues",
+     "tokens": [
+      "Gloria",
+      "Pushaina",
+      "Salgado"
+     ],
+     "formas": [
+      "GLORIA PUSHAINA SALGADO",
+      "Gloria",
+      "Gloria Pushaina",
+      "Gloria Pushaina Salgado",
+      "Pushaina"
+     ]
+    },
+    {
+     "nombre": "Yeferson Rodriguez Castro",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Yeferson",
+      "Rodriguez",
+      "Castro"
+     ],
+     "formas": [
+      "Rodriguez",
+      "YEFERSON RODRIGUEZ CASTRO",
+      "Yeferson",
+      "Yeferson Rodriguez",
+      "Yeferson Rodriguez Castro"
+     ]
+    },
+    {
+     "nombre": "Hernan Tapias Moreno",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Hernan",
+      "Tapias",
+      "Moreno"
+     ],
+     "formas": [
+      "HERNAN TAPIAS MORENO",
+      "Hernan",
+      "Hernan Tapias",
+      "Hernan Tapias Moreno",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Yeimy Rodriguez Salgado",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Yeimy",
+      "Rodriguez",
+      "Salgado"
+     ],
+     "formas": [
+      "Rodriguez",
+      "YEIMY RODRIGUEZ SALGADO",
+      "Yeimy",
+      "Yeimy Rodriguez",
+      "Yeimy Rodriguez Salgado"
+     ]
+    },
+    {
+     "nombre": "Fredy Cordoba Palacios",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Fredy",
+      "Cordoba",
+      "Palacios"
+     ],
+     "formas": [
+      "Cordoba",
+      "FREDY CORDOBA PALACIOS",
+      "Fredy",
+      "Fredy Cordoba",
+      "Fredy Cordoba Palacios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0014",
+   "sim": "7700031673",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700031673\nFecha de apertura: 04/04/2026. Motivo: omision o negligencia.\nSe recibe a la niña MAYERLI PUSHAINA URIANA, identificado con NUIP 1250544208.\nComparece Luisa Uriana Gomez, C.C. 40.323.556, quien manifiesta que dio a luz a Mayerli hace 5 años.\nEl progenitor Yeferson Pushaina Mosquera no se presenta a la diligencia.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nMariana Pushaina Uriana, hermana mayor de la niña, refiere que la convivencia es dificil.\nSe contacta a Andrea Gomez Palacios, quien manifiesta ser hermana de la progenitora, y ofrece apoyo.\nYorladis Gomez Ibarguen, mama de la señora Luisa, es la red de apoyo principal.\nSe ubica a Wuilmer Pushaina Lopez en Sincelejo; se agenda llamada.\nHernan Valencia Herrera, compañero sentimental de la progenitora, convive en la vivienda.\nPara constancia se firma en Barranquilla. Nota: CUMPLASE.\nLa señora Uriana refiere que Mayerli duerme con Mariana.\nAndrea indica que puede recibir a Mayerli los fines de semana.\nLa valoracion la realiza defensor de familia Dairo Cuesta Mosquera.\nFirma Paola Montano Lopez, defensora de familia del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Mayerli Pushaina Uriana",
+     "rol": "NNA",
+     "dificultad": "directo",
+     "tokens": [
+      "Mayerli",
+      "Pushaina",
+      "Uriana"
+     ],
+     "formas": [
+      "MAYERLI PUSHAINA URIANA",
+      "Mayerli",
+      "Mayerli Pushaina",
+      "Mayerli Pushaina Uriana",
+      "Pushaina"
+     ]
+    },
+    {
+     "nombre": "Luisa Uriana Gomez",
+     "rol": "Madre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Luisa",
+      "Uriana",
+      "Gomez"
+     ],
+     "formas": [
+      "LUISA URIANA GOMEZ",
+      "Luisa",
+      "Luisa Uriana",
+      "Luisa Uriana Gomez",
+      "Uriana"
+     ]
+    },
+    {
+     "nombre": "Yeferson Pushaina Mosquera",
+     "rol": "Padre",
+     "dificultad": "directo",
+     "tokens": [
+      "Yeferson",
+      "Pushaina",
+      "Mosquera"
+     ],
+     "formas": [
+      "Pushaina",
+      "YEFERSON PUSHAINA MOSQUERA",
+      "Yeferson",
+      "Yeferson Pushaina",
+      "Yeferson Pushaina Mosquera"
+     ]
+    },
+    {
+     "nombre": "Mariana Pushaina Uriana",
+     "rol": "Hermano",
+     "dificultad": "despues",
+     "tokens": [
+      "Mariana",
+      "Pushaina",
+      "Uriana"
+     ],
+     "formas": [
+      "MARIANA PUSHAINA URIANA",
+      "Mariana",
+      "Mariana Pushaina",
+      "Mariana Pushaina Uriana",
+      "Pushaina"
+     ]
+    },
+    {
+     "nombre": "Andrea Gomez Palacios",
+     "rol": "Tia",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Andrea",
+      "Gomez",
+      "Palacios"
+     ],
+     "formas": [
+      "ANDREA GOMEZ PALACIOS",
+      "Andrea",
+      "Andrea Gomez",
+      "Andrea Gomez Palacios",
+      "Gomez"
+     ]
+    },
+    {
+     "nombre": "Yorladis Gomez Ibarguen",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Yorladis",
+      "Gomez",
+      "Ibarguen"
+     ],
+     "formas": [
+      "Gomez",
+      "YORLADIS GOMEZ IBARGUEN",
+      "Yorladis",
+      "Yorladis Gomez",
+      "Yorladis Gomez Ibarguen"
+     ]
+    },
+    {
+     "nombre": "Wuilmer Pushaina Lopez",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Wuilmer",
+      "Pushaina",
+      "Lopez"
+     ],
+     "formas": [
+      "Pushaina",
+      "WUILMER PUSHAINA LOPEZ",
+      "Wuilmer",
+      "Wuilmer Pushaina",
+      "Wuilmer Pushaina Lopez"
+     ]
+    },
+    {
+     "nombre": "Hernan Valencia Herrera",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Hernan",
+      "Valencia",
+      "Herrera"
+     ],
+     "formas": [
+      "HERNAN VALENCIA HERRERA",
+      "Hernan",
+      "Hernan Valencia",
+      "Hernan Valencia Herrera",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Dairo Cuesta Mosquera",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Dairo",
+      "Cuesta",
+      "Mosquera"
+     ],
+     "formas": [
+      "Cuesta",
+      "DAIRO CUESTA MOSQUERA",
+      "Dairo",
+      "Dairo Cuesta",
+      "Dairo Cuesta Mosquera"
+     ]
+    },
+    {
+     "nombre": "Paola Montano Lopez",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Paola",
+      "Montano",
+      "Lopez"
+     ],
+     "formas": [
+      "Montano",
+      "PAOLA MONTANO LOPEZ",
+      "Paola",
+      "Paola Montano",
+      "Paola Montano Lopez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0015",
+   "sim": "7700028064",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700028064\nFecha de apertura: 13/10/2026. Motivo: omision o negligencia.\nSANTIAGO HERRERA URIANA, hijo de la señora Diana Uriana, ingresa al servicio.\nComparece Diana Uriana Caicedo, madre del niño, C.C. 33.556.322.\nSe cita a Javier Herrera Salgado, quien reconocio a Santiago en el registro civil, pero no asiste.\nEl NNA asiste al Colegio Santa Ines del barrio Villa Nueva.\nSofia Herrera Uriana, otro hijo de la señora Uriana y del señor Herrera, refiere que la convivencia es dificil.\nLa docente Marcela Caicedo Valencia, tia materna del niño, ofrece apoyo.\nArelis Caicedo Rojas, mama de la señora Diana, es la red de apoyo principal.\nSe ubica a Dairo Herrera Gomez en Sincelejo; se agenda llamada.\nFabian Castro Arboleda, compañero sentimental de la progenitora, convive en la vivienda.\nSe remite a la Fundacion Renacer y a la Comisaria de Familia de Soledad.\nLa señora Uriana refiere que Santiago duerme con Sofia.\nMarcela indica que puede recibir a Santiago los fines de semana.\nLa valoracion la realiza trabajador social Carlos Barrios Cuesta.\nFirma Wilson Castro Gomez, comisario de familia del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Santiago Herrera Uriana",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Santiago",
+      "Herrera",
+      "Uriana"
+     ],
+     "formas": [
+      "Herrera",
+      "SANTIAGO HERRERA URIANA",
+      "Santiago",
+      "Santiago Herrera",
+      "Santiago Herrera Uriana"
+     ]
+    },
+    {
+     "nombre": "Diana Uriana Caicedo",
+     "rol": "Madre",
+     "dificultad": "despues",
+     "tokens": [
+      "Diana",
+      "Uriana",
+      "Caicedo"
+     ],
+     "formas": [
+      "DIANA URIANA CAICEDO",
+      "Diana",
+      "Diana Uriana",
+      "Diana Uriana Caicedo",
+      "Uriana"
+     ]
+    },
+    {
+     "nombre": "Javier Herrera Salgado",
+     "rol": "Padre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Javier",
+      "Herrera",
+      "Salgado"
+     ],
+     "formas": [
+      "Herrera",
+      "JAVIER HERRERA SALGADO",
+      "Javier",
+      "Javier Herrera",
+      "Javier Herrera Salgado"
+     ]
+    },
+    {
+     "nombre": "Sofia Herrera Uriana",
+     "rol": "Hermano",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Sofia",
+      "Herrera",
+      "Uriana"
+     ],
+     "formas": [
+      "Herrera",
+      "SOFIA HERRERA URIANA",
+      "Sofia",
+      "Sofia Herrera",
+      "Sofia Herrera Uriana"
+     ]
+    },
+    {
+     "nombre": "Marcela Caicedo Valencia",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Marcela",
+      "Caicedo",
+      "Valencia"
+     ],
+     "formas": [
+      "Caicedo",
+      "MARCELA CAICEDO VALENCIA",
+      "Marcela",
+      "Marcela Caicedo",
+      "Marcela Caicedo Valencia"
+     ]
+    },
+    {
+     "nombre": "Arelis Caicedo Rojas",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Arelis",
+      "Caicedo",
+      "Rojas"
+     ],
+     "formas": [
+      "ARELIS CAICEDO ROJAS",
+      "Arelis",
+      "Arelis Caicedo",
+      "Arelis Caicedo Rojas",
+      "Caicedo"
+     ]
+    },
+    {
+     "nombre": "Dairo Herrera Gomez",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Dairo",
+      "Herrera",
+      "Gomez"
+     ],
+     "formas": [
+      "DAIRO HERRERA GOMEZ",
+      "Dairo",
+      "Dairo Herrera",
+      "Dairo Herrera Gomez",
+      "Herrera"
+     ]
+    },
+    {
+     "nombre": "Fabian Castro Arboleda",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Fabian",
+      "Castro",
+      "Arboleda"
+     ],
+     "formas": [
+      "Castro",
+      "FABIAN CASTRO ARBOLEDA",
+      "Fabian",
+      "Fabian Castro",
+      "Fabian Castro Arboleda"
+     ]
+    },
+    {
+     "nombre": "Carlos Barrios Cuesta",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Carlos",
+      "Barrios",
+      "Cuesta"
+     ],
+     "formas": [
+      "Barrios",
+      "CARLOS BARRIOS CUESTA",
+      "Carlos",
+      "Carlos Barrios",
+      "Carlos Barrios Cuesta"
+     ]
+    },
+    {
+     "nombre": "Wilson Castro Gomez",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Wilson",
+      "Castro",
+      "Gomez"
+     ],
+     "formas": [
+      "Castro",
+      "WILSON CASTRO GOMEZ",
+      "Wilson",
+      "Wilson Castro",
+      "Wilson Castro Gomez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0016",
+   "sim": "7700045485",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700045485\nFecha de apertura: 04/10/2026. Motivo: omision o negligencia.\nSe recibe a la niña MAYERLI LOPEZ CASTRO, identificado con NUIP 1109810662.\nComparece Paola Castro Salgado, madre de la niña, C.C. 80.408.311.\nEl progenitor Andres Lopez Moreno no se presenta a la diligencia.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nSalome Lopez Castro, otro hijo de la señora Castro y del señor Lopez, refiere que la convivencia es dificil.\nSe contacta a Leidy Salgado Ibarguen, tia materna, quien ofrece apoyo.\nNombre: Yuranis Salgado Ocampo | Parentesco: abuela materna | Telefono: 328 184 7119\nSe ubica a Oscar Lopez Barrios en Sincelejo; se agenda llamada.\nJorge Rengifo Uriana, quien no es el padre biologico de la niña, convive con la señora Castro desde hace dos años.\nLa familia proviene de Maracaibo, Venezuela, y reside en el departamento de Bolivar.\nLa señora Castro refiere que Mayerli duerme con Salome.\nLeidy indica que puede recibir a Mayerli los fines de semana.\nLa valoracion la realiza defensora de familia Arelis Rojas Mosquera.\nFirma Brayan Gomez Salgado, psicologo del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Mayerli Lopez Castro",
+     "rol": "NNA",
+     "dificultad": "directo",
+     "tokens": [
+      "Mayerli",
+      "Lopez",
+      "Castro"
+     ],
+     "formas": [
+      "Lopez",
+      "MAYERLI LOPEZ CASTRO",
+      "Mayerli",
+      "Mayerli Lopez",
+      "Mayerli Lopez Castro"
+     ]
+    },
+    {
+     "nombre": "Paola Castro Salgado",
+     "rol": "Madre",
+     "dificultad": "despues",
+     "tokens": [
+      "Paola",
+      "Castro",
+      "Salgado"
+     ],
+     "formas": [
+      "Castro",
+      "PAOLA CASTRO SALGADO",
+      "Paola",
+      "Paola Castro",
+      "Paola Castro Salgado"
+     ]
+    },
+    {
+     "nombre": "Andres Lopez Moreno",
+     "rol": "Padre",
+     "dificultad": "directo",
+     "tokens": [
+      "Andres",
+      "Lopez",
+      "Moreno"
+     ],
+     "formas": [
+      "ANDRES LOPEZ MORENO",
+      "Andres",
+      "Andres Lopez",
+      "Andres Lopez Moreno",
+      "Lopez"
+     ]
+    },
+    {
+     "nombre": "Salome Lopez Castro",
+     "rol": "Hermano",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Salome",
+      "Lopez",
+      "Castro"
+     ],
+     "formas": [
+      "Lopez",
+      "SALOME LOPEZ CASTRO",
+      "Salome",
+      "Salome Lopez",
+      "Salome Lopez Castro"
+     ]
+    },
+    {
+     "nombre": "Leidy Salgado Ibarguen",
+     "rol": "Tia",
+     "dificultad": "despues",
+     "tokens": [
+      "Leidy",
+      "Salgado",
+      "Ibarguen"
+     ],
+     "formas": [
+      "LEIDY SALGADO IBARGUEN",
+      "Leidy",
+      "Leidy Salgado",
+      "Leidy Salgado Ibarguen",
+      "Salgado"
+     ]
+    },
+    {
+     "nombre": "Yuranis Salgado Ocampo",
+     "rol": "Abuela",
+     "dificultad": "tabla",
+     "tokens": [
+      "Yuranis",
+      "Salgado",
+      "Ocampo"
+     ],
+     "formas": [
+      "Salgado",
+      "YURANIS SALGADO OCAMPO",
+      "Yuranis",
+      "Yuranis Salgado",
+      "Yuranis Salgado Ocampo"
+     ]
+    },
+    {
+     "nombre": "Oscar Lopez Barrios",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Oscar",
+      "Lopez",
+      "Barrios"
+     ],
+     "formas": [
+      "Lopez",
+      "OSCAR LOPEZ BARRIOS",
+      "Oscar",
+      "Oscar Lopez",
+      "Oscar Lopez Barrios"
+     ]
+    },
+    {
+     "nombre": "Jorge Rengifo Uriana",
+     "rol": "Cuidador",
+     "dificultad": "negacion",
+     "tokens": [
+      "Jorge",
+      "Rengifo",
+      "Uriana"
+     ],
+     "formas": [
+      "JORGE RENGIFO URIANA",
+      "Jorge",
+      "Jorge Rengifo",
+      "Jorge Rengifo Uriana",
+      "Rengifo"
+     ]
+    },
+    {
+     "nombre": "Arelis Rojas Mosquera",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Arelis",
+      "Rojas",
+      "Mosquera"
+     ],
+     "formas": [
+      "ARELIS ROJAS MOSQUERA",
+      "Arelis",
+      "Arelis Rojas",
+      "Arelis Rojas Mosquera",
+      "Rojas"
+     ]
+    },
+    {
+     "nombre": "Brayan Gomez Salgado",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Brayan",
+      "Gomez",
+      "Salgado"
+     ],
+     "formas": [
+      "BRAYAN GOMEZ SALGADO",
+      "Brayan",
+      "Brayan Gomez",
+      "Brayan Gomez Salgado",
+      "Gomez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0017",
+   "sim": "7700047736",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700047736\nFecha de apertura: 14/01/2026. Motivo: omision o negligencia.\nSALOME TAPIAS RENGIFO, hija de la señora Shirley Rengifo, ingresa al servicio.\nComparece Shirley Rengifo Arboleda, C.C. 98.915.515, quien manifiesta que dio a luz a Salome hace 10 años.\nSe cita a Kendry Tapias Lopez, padre biologico, quien no asiste.\nPrograma Hogar Gestor del ICBF; Centro Zonal Norte; Hospital Niño Jesus.\nTambien se entrevista a su hermano Santiago Tapias Rengifo, de 13 años.\nSe contacta a Yorladis Arboleda Gomez, tia materna, quien ofrece apoyo.\nArelis Arboleda Epieyu, abuela materna, es la red de apoyo principal.\nSe ubica a Jorge Tapias Castro en Sincelejo; se agenda llamada.\nWilson Caicedo Montano, quien no es el padre biologico de la niña, convive con la señora Rengifo desde hace dos años.\nSe remite a la Fundacion Renacer y a la Comisaria de Familia de Soledad.\nLa señora Rengifo refiere que Salome duerme con Santiago.\nYorladis indica que puede recibir a Salome los fines de semana.\nLa valoracion la realiza nutricionista Sandra Tapias Epieyu.\nElaboró: Wendy Medina Salgado - Defensora de Familia.\n",
+   "personas": [
+    {
+     "nombre": "Salome Tapias Rengifo",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Salome",
+      "Tapias",
+      "Rengifo"
+     ],
+     "formas": [
+      "SALOME TAPIAS RENGIFO",
+      "Salome",
+      "Salome Tapias",
+      "Salome Tapias Rengifo",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Shirley Rengifo Arboleda",
+     "rol": "Madre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Shirley",
+      "Rengifo",
+      "Arboleda"
+     ],
+     "formas": [
+      "Rengifo",
+      "SHIRLEY RENGIFO ARBOLEDA",
+      "Shirley",
+      "Shirley Rengifo",
+      "Shirley Rengifo Arboleda"
+     ]
+    },
+    {
+     "nombre": "Kendry Tapias Lopez",
+     "rol": "Padre",
+     "dificultad": "despues",
+     "tokens": [
+      "Kendry",
+      "Tapias",
+      "Lopez"
+     ],
+     "formas": [
+      "KENDRY TAPIAS LOPEZ",
+      "Kendry",
+      "Kendry Tapias",
+      "Kendry Tapias Lopez",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Santiago Tapias Rengifo",
+     "rol": "Hermano",
+     "dificultad": "directo",
+     "tokens": [
+      "Santiago",
+      "Tapias",
+      "Rengifo"
+     ],
+     "formas": [
+      "SANTIAGO TAPIAS RENGIFO",
+      "Santiago",
+      "Santiago Tapias",
+      "Santiago Tapias Rengifo",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Yorladis Arboleda Gomez",
+     "rol": "Tia",
+     "dificultad": "despues",
+     "tokens": [
+      "Yorladis",
+      "Arboleda",
+      "Gomez"
+     ],
+     "formas": [
+      "Arboleda",
+      "YORLADIS ARBOLEDA GOMEZ",
+      "Yorladis",
+      "Yorladis Arboleda",
+      "Yorladis Arboleda Gomez"
+     ]
+    },
+    {
+     "nombre": "Arelis Arboleda Epieyu",
+     "rol": "Abuela",
+     "dificultad": "despues",
+     "tokens": [
+      "Arelis",
+      "Arboleda",
+      "Epieyu"
+     ],
+     "formas": [
+      "ARELIS ARBOLEDA EPIEYU",
+      "Arboleda",
+      "Arelis",
+      "Arelis Arboleda",
+      "Arelis Arboleda Epieyu"
+     ]
+    },
+    {
+     "nombre": "Jorge Tapias Castro",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Jorge",
+      "Tapias",
+      "Castro"
+     ],
+     "formas": [
+      "JORGE TAPIAS CASTRO",
+      "Jorge",
+      "Jorge Tapias",
+      "Jorge Tapias Castro",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Wilson Caicedo Montano",
+     "rol": "Cuidador",
+     "dificultad": "negacion",
+     "tokens": [
+      "Wilson",
+      "Caicedo",
+      "Montano"
+     ],
+     "formas": [
+      "Caicedo",
+      "WILSON CAICEDO MONTANO",
+      "Wilson",
+      "Wilson Caicedo",
+      "Wilson Caicedo Montano"
+     ]
+    },
+    {
+     "nombre": "Sandra Tapias Epieyu",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Sandra",
+      "Tapias",
+      "Epieyu"
+     ],
+     "formas": [
+      "SANDRA TAPIAS EPIEYU",
+      "Sandra",
+      "Sandra Tapias",
+      "Sandra Tapias Epieyu",
+      "Tapias"
+     ]
+    },
+    {
+     "nombre": "Wendy Medina Salgado",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Wendy",
+      "Medina",
+      "Salgado"
+     ],
+     "formas": [
+      "Medina",
+      "WENDY MEDINA SALGADO",
+      "Wendy",
+      "Wendy Medina",
+      "Wendy Medina Salgado"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0018",
+   "sim": "7700064537",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700064537\nFecha de apertura: 26/08/2026. Motivo: omision o negligencia.\nSe recibe a la niña SOFIA MOSQUERA TAPIAS, identificado con NUIP 1314511153.\nComparece Yolanda Tapias Rengifo, C.C. 79.197.234, quien manifiesta que dio a luz a Sofia hace 5 años.\nEl progenitor Yair Mosquera Uriana no se presenta a la diligencia.\nLa familia proviene de Maracaibo, Venezuela, y reside en el departamento de Bolivar.\nTambien se entrevista a su hermano Santiago Mosquera Tapias, de 15 años.\nLa docente Arelis Rengifo Ibarguen, tia materna de la niña, ofrece apoyo.\nGloria Rengifo Arboleda, abuela materna, es la red de apoyo principal.\nSe ubica a Brayan Mosquera Palacios, abuelo paterno, en Sincelejo.\nJhoiner Ibarguen Montano, compañero sentimental de la progenitora, convive en la vivienda.\nPREGUNTADO: Cuentenos sobre su familia. CONTESTADO: Vivimos en Malambo, Atlantico.\nLa señora Tapias refiere que Sofia duerme con Santiago.\nArelis indica que puede recibir a Sofia los fines de semana.\nLa valoracion la realiza defensor de familia Dairo Valencia Ocampo.\nFirma Javier Uriana Quintero, comisario de familia del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Sofia Mosquera Tapias",
+     "rol": "NNA",
+     "dificultad": "directo",
+     "tokens": [
+      "Sofia",
+      "Mosquera",
+      "Tapias"
+     ],
+     "formas": [
+      "Mosquera",
+      "SOFIA MOSQUERA TAPIAS",
+      "Sofia",
+      "Sofia Mosquera",
+      "Sofia Mosquera Tapias"
+     ]
+    },
+    {
+     "nombre": "Yolanda Tapias Rengifo",
+     "rol": "Madre",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Yolanda",
+      "Tapias",
+      "Rengifo"
+     ],
+     "formas": [
+      "Tapias",
+      "YOLANDA TAPIAS RENGIFO",
+      "Yolanda",
+      "Yolanda Tapias",
+      "Yolanda Tapias Rengifo"
+     ]
+    },
+    {
+     "nombre": "Yair Mosquera Uriana",
+     "rol": "Padre",
+     "dificultad": "directo",
+     "tokens": [
+      "Yair",
+      "Mosquera",
+      "Uriana"
+     ],
+     "formas": [
+      "Mosquera",
+      "YAIR MOSQUERA URIANA",
+      "Yair",
+      "Yair Mosquera",
+      "Yair Mosquera Uriana"
+     ]
+    },
+    {
+     "nombre": "Santiago Mosquera Tapias",
+     "rol": "Hermano",
+     "dificultad": "directo",
+     "tokens": [
+      "Santiago",
+      "Mosquera",
+      "Tapias"
+     ],
+     "formas": [
+      "Mosquera",
+      "SANTIAGO MOSQUERA TAPIAS",
+      "Santiago",
+      "Santiago Mosquera",
+      "Santiago Mosquera Tapias"
+     ]
+    },
+    {
+     "nombre": "Arelis Rengifo Ibarguen",
+     "rol": "Tia",
+     "dificultad": "cargo_antes",
+     "tokens": [
+      "Arelis",
+      "Rengifo",
+      "Ibarguen"
+     ],
+     "formas": [
+      "ARELIS RENGIFO IBARGUEN",
+      "Arelis",
+      "Arelis Rengifo",
+      "Arelis Rengifo Ibarguen",
+      "Rengifo"
+     ]
+    },
+    {
+     "nombre": "Gloria Rengifo Arboleda",
+     "rol": "Abuela",
+     "dificultad": "despues",
+     "tokens": [
+      "Gloria",
+      "Rengifo",
+      "Arboleda"
+     ],
+     "formas": [
+      "GLORIA RENGIFO ARBOLEDA",
+      "Gloria",
+      "Gloria Rengifo",
+      "Gloria Rengifo Arboleda",
+      "Rengifo"
+     ]
+    },
+    {
+     "nombre": "Brayan Mosquera Palacios",
+     "rol": "Abuelo",
+     "dificultad": "despues",
+     "tokens": [
+      "Brayan",
+      "Mosquera",
+      "Palacios"
+     ],
+     "formas": [
+      "BRAYAN MOSQUERA PALACIOS",
+      "Brayan",
+      "Brayan Mosquera",
+      "Brayan Mosquera Palacios",
+      "Mosquera"
+     ]
+    },
+    {
+     "nombre": "Jhoiner Ibarguen Montano",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Jhoiner",
+      "Ibarguen",
+      "Montano"
+     ],
+     "formas": [
+      "Ibarguen",
+      "JHOINER IBARGUEN MONTANO",
+      "Jhoiner",
+      "Jhoiner Ibarguen",
+      "Jhoiner Ibarguen Montano"
+     ]
+    },
+    {
+     "nombre": "Dairo Valencia Ocampo",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Dairo",
+      "Valencia",
+      "Ocampo"
+     ],
+     "formas": [
+      "DAIRO VALENCIA OCAMPO",
+      "Dairo",
+      "Dairo Valencia",
+      "Dairo Valencia Ocampo",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Javier Uriana Quintero",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Javier",
+      "Uriana",
+      "Quintero"
+     ],
+     "formas": [
+      "JAVIER URIANA QUINTERO",
+      "Javier",
+      "Javier Uriana",
+      "Javier Uriana Quintero",
+      "Uriana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0019",
+   "sim": "7700050708",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700050708\nFecha de apertura: 15/12/2026. Motivo: omision o negligencia.\nJHOJAN VALENCIA QUINTERO, hijo de la señora Andrea Quintero, ingresa al servicio.\nComparece la progenitora Andrea Quintero Rengifo, C.C. 44.284.762, celular 308 241 2861.\nSe cita a Jorge Valencia Ocampo, padre biologico, quien no asiste.\nLa familia proviene de Maracaibo, Venezuela, y reside en el departamento de Bolivar.\nLuciana Valencia Quintero, hermana mayor del niño, refiere que la convivencia es dificil.\nSe contacta a Nelcy Rengifo Cordoba, quien manifiesta ser hermana de la progenitora, y ofrece apoyo.\nYeimy Rengifo Cordoba, mama de la señora Andrea, es la red de apoyo principal.\nSe ubica a Mauricio Valencia Rodriguez en Sincelejo; se agenda llamada.\nJhoiner Gomez Arboleda, compañero sentimental de la progenitora, convive en la vivienda.\nLa familia proviene de Maracaibo, Venezuela, y reside en el departamento de Bolivar.\nLa señora Quintero refiere que Jhojan duerme con Luciana.\nNelcy indica que puede recibir a Jhojan los fines de semana.\nLa valoracion la realiza defensora de familia Yuranis Salgado Arboleda.\nFirma Yorladis Arboleda Rengifo, nutricionista del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Jhojan Valencia Quintero",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Jhojan",
+      "Valencia",
+      "Quintero"
+     ],
+     "formas": [
+      "JHOJAN VALENCIA QUINTERO",
+      "Jhojan",
+      "Jhojan Valencia",
+      "Jhojan Valencia Quintero",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Andrea Quintero Rengifo",
+     "rol": "Madre",
+     "dificultad": "directo",
+     "tokens": [
+      "Andrea",
+      "Quintero",
+      "Rengifo"
+     ],
+     "formas": [
+      "ANDREA QUINTERO RENGIFO",
+      "Andrea",
+      "Andrea Quintero",
+      "Andrea Quintero Rengifo",
+      "Quintero"
+     ]
+    },
+    {
+     "nombre": "Jorge Valencia Ocampo",
+     "rol": "Padre",
+     "dificultad": "despues",
+     "tokens": [
+      "Jorge",
+      "Valencia",
+      "Ocampo"
+     ],
+     "formas": [
+      "JORGE VALENCIA OCAMPO",
+      "Jorge",
+      "Jorge Valencia",
+      "Jorge Valencia Ocampo",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Luciana Valencia Quintero",
+     "rol": "Hermano",
+     "dificultad": "despues",
+     "tokens": [
+      "Luciana",
+      "Valencia",
+      "Quintero"
+     ],
+     "formas": [
+      "LUCIANA VALENCIA QUINTERO",
+      "Luciana",
+      "Luciana Valencia",
+      "Luciana Valencia Quintero",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Nelcy Rengifo Cordoba",
+     "rol": "Tia",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Nelcy",
+      "Rengifo",
+      "Cordoba"
+     ],
+     "formas": [
+      "NELCY RENGIFO CORDOBA",
+      "Nelcy",
+      "Nelcy Rengifo",
+      "Nelcy Rengifo Cordoba",
+      "Rengifo"
+     ]
+    },
+    {
+     "nombre": "Yeimy Rengifo Cordoba",
+     "rol": "Abuela",
+     "dificultad": "indirecto",
+     "tokens": [
+      "Yeimy",
+      "Rengifo",
+      "Cordoba"
+     ],
+     "formas": [
+      "Rengifo",
+      "YEIMY RENGIFO CORDOBA",
+      "Yeimy",
+      "Yeimy Rengifo",
+      "Yeimy Rengifo Cordoba"
+     ]
+    },
+    {
+     "nombre": "Mauricio Valencia Rodriguez",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Mauricio",
+      "Valencia",
+      "Rodriguez"
+     ],
+     "formas": [
+      "MAURICIO VALENCIA RODRIGUEZ",
+      "Mauricio",
+      "Mauricio Valencia",
+      "Mauricio Valencia Rodriguez",
+      "Valencia"
+     ]
+    },
+    {
+     "nombre": "Jhoiner Gomez Arboleda",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Jhoiner",
+      "Gomez",
+      "Arboleda"
+     ],
+     "formas": [
+      "Gomez",
+      "JHOINER GOMEZ ARBOLEDA",
+      "Jhoiner",
+      "Jhoiner Gomez",
+      "Jhoiner Gomez Arboleda"
+     ]
+    },
+    {
+     "nombre": "Yuranis Salgado Arboleda",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Yuranis",
+      "Salgado",
+      "Arboleda"
+     ],
+     "formas": [
+      "Salgado",
+      "YURANIS SALGADO ARBOLEDA",
+      "Yuranis",
+      "Yuranis Salgado",
+      "Yuranis Salgado Arboleda"
+     ]
+    },
+    {
+     "nombre": "Yorladis Arboleda Rengifo",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Yorladis",
+      "Arboleda",
+      "Rengifo"
+     ],
+     "formas": [
+      "Arboleda",
+      "YORLADIS ARBOLEDA RENGIFO",
+      "Yorladis",
+      "Yorladis Arboleda",
+      "Yorladis Arboleda Rengifo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C-0020",
+   "sim": "7700072939",
+   "texto": "ICBF - IMPRESION DE ACTUACIONES - SIM 7700072939\nFecha de apertura: 19/04/2026. Motivo: omision o negligencia.\nMARIANA CASTRO RODRIGUEZ, hija de la señora Yorladis Rodriguez, ingresa al servicio.\nComparece Yorladis Rodriguez Mosquera, madre de la niña, C.C. 77.573.872.\nSe cita a Fabian Castro Rengifo, padre biologico, quien no asiste.\nPara constancia se firma en Barranquilla. Nota: CUMPLASE.\nTambien se entrevista a su hermano Dilan Castro Rodriguez, de 8 años.\nSe contacta a Liliana Mosquera Mosquera, tia materna, quien ofrece apoyo.\nNombre: Yolanda Mosquera Ocampo | Parentesco: abuela materna | Telefono: 310 576 9020\nSe ubica a Dairo Castro Palacios en Sincelejo; se agenda llamada.\nWilson Salgado Rodriguez, compañero sentimental de la progenitora, convive en la vivienda.\nLa familia proviene de Maracaibo, Venezuela, y reside en el departamento de Bolivar.\nLa señora Rodriguez refiere que Mariana duerme con Dilan.\nLiliana indica que puede recibir a Mariana los fines de semana.\nLa valoracion la realiza defensor de familia Brayan Montano Valencia.\nFirma Yeferson Moreno Palacios, trabajador social del Centro Zonal.\n",
+   "personas": [
+    {
+     "nombre": "Mariana Castro Rodriguez",
+     "rol": "NNA",
+     "dificultad": "despues",
+     "tokens": [
+      "Mariana",
+      "Castro",
+      "Rodriguez"
+     ],
+     "formas": [
+      "Castro",
+      "MARIANA CASTRO RODRIGUEZ",
+      "Mariana",
+      "Mariana Castro",
+      "Mariana Castro Rodriguez"
+     ]
+    },
+    {
+     "nombre": "Yorladis Rodriguez Mosquera",
+     "rol": "Madre",
+     "dificultad": "despues",
+     "tokens": [
+      "Yorladis",
+      "Rodriguez",
+      "Mosquera"
+     ],
+     "formas": [
+      "Rodriguez",
+      "YORLADIS RODRIGUEZ MOSQUERA",
+      "Yorladis",
+      "Yorladis Rodriguez",
+      "Yorladis Rodriguez Mosquera"
+     ]
+    },
+    {
+     "nombre": "Fabian Castro Rengifo",
+     "rol": "Padre",
+     "dificultad": "despues",
+     "tokens": [
+      "Fabian",
+      "Castro",
+      "Rengifo"
+     ],
+     "formas": [
+      "Castro",
+      "FABIAN CASTRO RENGIFO",
+      "Fabian",
+      "Fabian Castro",
+      "Fabian Castro Rengifo"
+     ]
+    },
+    {
+     "nombre": "Dilan Castro Rodriguez",
+     "rol": "Hermano",
+     "dificultad": "directo",
+     "tokens": [
+      "Dilan",
+      "Castro",
+      "Rodriguez"
+     ],
+     "formas": [
+      "Castro",
+      "DILAN CASTRO RODRIGUEZ",
+      "Dilan",
+      "Dilan Castro",
+      "Dilan Castro Rodriguez"
+     ]
+    },
+    {
+     "nombre": "Liliana Mosquera Mosquera",
+     "rol": "Tia",
+     "dificultad": "despues",
+     "tokens": [
+      "Liliana",
+      "Mosquera",
+      "Mosquera"
+     ],
+     "formas": [
+      "LILIANA MOSQUERA MOSQUERA",
+      "Liliana",
+      "Liliana Mosquera",
+      "Liliana Mosquera Mosquera",
+      "Mosquera"
+     ]
+    },
+    {
+     "nombre": "Yolanda Mosquera Ocampo",
+     "rol": "Abuela",
+     "dificultad": "tabla",
+     "tokens": [
+      "Yolanda",
+      "Mosquera",
+      "Ocampo"
+     ],
+     "formas": [
+      "Mosquera",
+      "YOLANDA MOSQUERA OCAMPO",
+      "Yolanda",
+      "Yolanda Mosquera",
+      "Yolanda Mosquera Ocampo"
+     ]
+    },
+    {
+     "nombre": "Dairo Castro Palacios",
+     "rol": "Abuelo",
+     "dificultad": "sin_pista",
+     "tokens": [
+      "Dairo",
+      "Castro",
+      "Palacios"
+     ],
+     "formas": [
+      "Castro",
+      "DAIRO CASTRO PALACIOS",
+      "Dairo",
+      "Dairo Castro",
+      "Dairo Castro Palacios"
+     ]
+    },
+    {
+     "nombre": "Wilson Salgado Rodriguez",
+     "rol": "Cuidador",
+     "dificultad": "despues",
+     "tokens": [
+      "Wilson",
+      "Salgado",
+      "Rodriguez"
+     ],
+     "formas": [
+      "Salgado",
+      "WILSON SALGADO RODRIGUEZ",
+      "Wilson",
+      "Wilson Salgado",
+      "Wilson Salgado Rodriguez"
+     ]
+    },
+    {
+     "nombre": "Brayan Montano Valencia",
+     "rol": "Func",
+     "dificultad": "directo",
+     "tokens": [
+      "Brayan",
+      "Montano",
+      "Valencia"
+     ],
+     "formas": [
+      "BRAYAN MONTANO VALENCIA",
+      "Brayan",
+      "Brayan Montano",
+      "Brayan Montano Valencia",
+      "Montano"
+     ]
+    },
+    {
+     "nombre": "Yeferson Moreno Palacios",
+     "rol": "Func",
+     "dificultad": "despues",
+     "tokens": [
+      "Yeferson",
+      "Moreno",
+      "Palacios"
+     ],
+     "formas": [
+      "Moreno",
+      "YEFERSON MORENO PALACIOS",
+      "Yeferson",
+      "Yeferson Moreno",
+      "Yeferson Moreno Palacios"
+     ]
+    }
+   ]
+  }
+ ]
+}

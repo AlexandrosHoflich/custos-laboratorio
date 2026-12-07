@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio IA · Custos Nominum</title>
+<style>
+  :root { color-scheme: light dark; --borde: #8884; }
+  body { font: 16px/1.45 system-ui, sans-serif; margin: 0 auto; max-width: 1100px; padding: 16px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  .aviso { font-size: .9rem; opacity: .8; margin: 0 0 12px; }
+  fieldset { border: 1px solid var(--borde); border-radius: 8px; margin: 0 0 12px; }
+  label { display: inline-flex; gap: 6px; align-items: center; margin: 4px 14px 4px 0; min-height: 44px; }
+  button { font: inherit; padding: 10px 18px; border-radius: 8px; min-height: 44px; cursor: pointer; }
+  #estado { white-space: pre-wrap; font: 13px/1.4 ui-monospace, monospace; background: #8881; padding: 10px; border-radius: 8px; max-height: 240px; overflow: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; margin-top: 12px; }
+  th, td { border: 1px solid var(--borde); padding: 6px 8px; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  .ok { color: #1a7f37; } .mal { color: #c0392b; }
+  @media (max-width: 600px) { table { font-size: .78rem; } th, td { padding: 4px; } }
+</style>
+</head>
+<body>
+<h1>Laboratorio IA · Custos Nominum</h1>
+<p class="aviso">Versión web (v0.2-web) para medir en iPad y S25. Solo datos FICTICIOS. Los modelos se bajan una vez de Hugging Face y solo se usan si su huella SHA-256 coincide con la del Lenovo; los cálculos corren en este navegador y nada se envía. No es la app.</p>
+
+<fieldset>
+  <legend>Combinaciones a medir</legend>
+  <label><input type="checkbox" value="A" checked> A · Reglas (v0.17.3)</label>
+  <label><input type="checkbox" value="B" checked> B · Solo NER</label>
+  <label><input type="checkbox" value="C05" checked> C · Solo LLM 0,5B</label>
+  <label><input type="checkbox" value="C15"> C · Solo LLM 1,5B</label>
+  <label><input type="checkbox" value="D" checked> D · Reglas + NER</label>
+  <label><input type="checkbox" value="E05" checked> E · Reglas + LLM 0,5B</label>
+  <label><input type="checkbox" value="E15"> E · Reglas + LLM 1,5B</label>
+  <label><input type="checkbox" value="F05" checked> F · Reglas + NER + LLM 0,5B</label>
+  <label><input type="checkbox" value="F15"> F · Reglas + NER + LLM 1,5B</label>
+</fieldset>
+<fieldset>
+  <legend>Opciones</legend>
+  <label>Casos <input id="ncasos" type="number" min="1" max="20" value="20" style="width:4em"></label>
+  <label>Motor <select id="motor"><option value="wasm">WASM (procesador)</option><option value="webgpu">WebGPU (tarjeta gráfica)</option></select></label>
+  <label>Formato del LLM <select id="formato"><option value="q4f16">q4f16 (iPad y S25, por medir)</option><option value="q8">int8 (Lenovo)</option></select></label>
+</fieldset>
+<p><button id="correr">Medir</button> <button id="bajar" disabled>Guardar resultados</button> <button id="borrar">Borrar modelos descargados</button></p>
+<div id="estado">Listo.</div>
+<div id="tabla"></div>
+<script type="module" src="js/lab.js?v=web1"></script>
+</body>
+</html>
